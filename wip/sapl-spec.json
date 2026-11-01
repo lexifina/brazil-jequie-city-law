@@ -1,0 +1,11 @@
+{
+ "folder": "brazil-jequie-city-law",
+ "host": "sapl.jequie.ba.leg.br",
+ "city": "Jequié",
+ "uf": "BA",
+ "code": "BR-BA-JEQUIE",
+ "slug": "brazil-jequie-city",
+ "tz": "America/Bahia",
+ "email_domain": "jequie.ba.leg.br",
+ "laws": true
+}

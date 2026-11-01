@@ -1,0 +1,372 @@
+{
+ "country": {
+  "code": "BR-BA-JEQUIE",
+  "name": "Jequié",
+  "slug": "brazil-jequie-city",
+  "lang": "pt",
+  "tz": "America/Bahia",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Jequié (SAPL)",
+   "email": "sapl@jequie.ba.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Jequié, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.jequie.ba.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Jequié, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.jequie.ba.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-01",
+   "licence": "Texts: Câmara Municipal de Jequié, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.jequie.ba.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "4 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2025-02481": {
+   "label": "Lei nº 2.481, de 31 de outubro de 2025",
+   "title": "\"DISPÕE SOBRE A CRIAÇÃO DOS CARGOS EFETIVOS DE ENTREVISTADOR SOCIAL E PEDAGOGO SOCIAL, ALTERA A LEI MUNICIPAL N. 1.992 DE 01 DE JULHO DE 2016, NOS TERMOS EM QUE ESPECIFICA, E DÁ OUTRAS PROVIDÊNCIAS.\"",
+   "kind": "law",
+   "enacted": "2025-10-31",
+   "published": null,
+   "url": "https://sapl.jequie.ba.leg.br/norma/1765",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-02480": {
+   "label": "Lei nº 2.480, de 31 de outubro de 2025",
+   "title": "ALTERA DISPOSITIVOS DA LEI MUNICIPAL Nº 1.992, DE 01 DE JULHO DE 2016, QUE DISPÕE SOBRE A CRIAÇÃO DO PLANO DE CARGOS, CARREIRA E REMUNERAÇÃO DOS SERVIDORES PÚBLICOS DO MUNICÍPIO, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-10-31",
+   "published": null,
+   "url": "https://sapl.jequie.ba.leg.br/norma/1766",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-02444": {
+   "label": "Lei nº 2.444, de 14 de abril de 2025",
+   "title": "MODIFICA A LEI Nº 2.291 DE 19 DE ABRIL DE 2023 QUE CRIA O CONSELHO MUNICIPAL DE PROMOÇÃO DA IGUALDADE RACIAL - COMPIR E INSTITUI O FUNDO MUNICIPAL DE PROMOÇÃO DA IGUALDADE RACIAL E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "2025-04-14",
+   "published": null,
+   "url": "https://sapl.jequie.ba.leg.br/norma/1714",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-2025-02439": {
+   "label": "Lei nº 2.439, de 9 de abril de 2025",
+   "title": "DENOMINA DE CAMPO MARCIO OLIVEIRA FERNANDES (MOLA) LOCALIZADO NA PRAÇA DESEMBARGADOR ALBIANI ENTRE AS RUAS P E L NA URBIS IV, BAIRRO ESPÍRITO SANTO.",
+   "kind": "law",
+   "enacted": "2025-04-09",
+   "published": null,
+   "url": "https://sapl.jequie.ba.leg.br/norma/1715",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2025-02481",
+   "short": "Lei 2481/2025",
+   "title": "Lei nº 2.481, de 31 de outubro de 2025",
+   "url": "https://sapl.jequie.ba.leg.br/norma/1765",
+   "first_law": "lei-2025-02481",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-31",
+     "source_url": "https://sapl.jequie.ba.leg.br/media/sapl/public/normajuridica/2025/1765/lei_no_2.481-cria_cargo_de_entrevistador_e_pedagogo_social.pdf",
+     "sha256": "d9cd03138d3c7b5ca06f1d872ed06e500f0d25f4b16ecf2d5cbef882239bdb32",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.481- EM 31 DE OUTUBRO DE 2025.\n\"DISPÕE SOBRE A CRIAÇÃO DOS CARGOS EFETIVOS DE ENTREVISTADOR SOCIAL E PEDAGOGO SOCIAL, ALTERA A LEI MUNICIPAL N. 1.992 DE 01 DE JULHO DE 2016, NOS TERMOS EM QUE ESPECIFICA, E DÁ OUTRAS PROVIDÊNCIAS.\"\nO PREFEITO DO MUNICÍPIO DE JEQUIÉ, ESTADO DA BAHIA, no uso de suas atribuições legais, que lhe são conferidas pela Lei Orgânica Municipal, faz saber que a Câmara Municipal de Vereadores aprovou e eu sanciono o presente Projeto de Lei.\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Ficam criados os cargos efetivos de Entrevistador Social e Pedagogo Social no âmbito do Município de Jequié.\nParágrafo único - As atribuições dos cargos e requisitos de investidura estão descritas no Anexo I desta lei.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O cargo de Entrevistador Social fica inserido no Anexo I, Grupo 3 da Lei n.\n1.992 de 01 de julho de 2016, integrando o Subgrupo M1 para fixação dos vencimentos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O cargo de Pedagogo Social fica inserido no Anexo I, Grupo 6 da Lei n. 1.992 de 01 de julho de 2016, integrando o Subgrupo S para fixação dos vencimentos.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Altera o quadro dos cargos públicos com respectivo número de vagas e carga horária semanal, grupo ocupacional 6 do anexo V da Lei Municipal 1.992/2016.\n§ 1º - Fica ampliado para 17 (dezessete) o número de cargos de Nutricionista.\nCERTIFICAÇÃO DIGITAL: MKFEQ0FDRTA0Q0U2MTNENK Esta edição encontra-se no site oficial deste ente.\nESTADO DA BAHIA PREFEITURA MUNICIPAL DE JEQUIÉ SECRETARIA MUNICIPAL DE GOVERNO Prefeitura Municipal de Jequié - Praça Duque de Caxias, s/n, Jequiezinho, Jequié/BA: CEP: 45203-960: Fone 0800 808 0118: Email: governo@jequie.ba.gov.br\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º -Altera o quadro dos cargos públicos com respectivo número de vagas e carga horária semanal, grupo ocupacional 4 do anexo V da Lei Municipal 1.992/2016.\n§ 1º - Fica incluído no grupo ocupacional 4 do anexo V, 06 (seis) cargos de Técnico em Radiologia.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Esta Lei entrará em vigor na data de sua publicação, revogadas as possíveis disposições em contrário.\nRegistre-se e Publique-se.\nSECRETARIA MUNICIPAL DE GOVERNO, EM 31 DE OUTUBRO DE 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.481, de 31 de outubro de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-02480",
+   "short": "Lei 2480/2025",
+   "title": "Lei nº 2.480, de 31 de outubro de 2025",
+   "url": "https://sapl.jequie.ba.leg.br/norma/1766",
+   "first_law": "lei-2025-02480",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-10-31",
+     "source_url": "https://sapl.jequie.ba.leg.br/media/sapl/public/normajuridica/2025/1766/lei_no_2.480-_alteracao_da_carga_horaria_dos_efetivos.pdf",
+     "sha256": "d228a16ce01514d912769109557f6a4a19b7e175b34ff0048c6953e2465f10d7",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.480- EM 31 DE OUTUBRO DE 2025.\n\"ALTERA DISPOSITIVOS DA LEI MUNICIPAL Nº 1.992, DE 01 DE JULHO DE 2016, QUE DISPÕE SOBRE A CRIAÇÃO DO PLANO DE CARGOS, CARREIRA E REMUNERAÇÃO DOS SERVIDORES PÚBLICOS DO MUNICÍPIO, E DÁ OUTRAS PROVIDÊNCIAS\".\nO PREFEITO DO MUNICÍPIO DE JEQUIÉ, ESTADO DA BAHIA, no uso de suas atribuições legais e na forma prevista na Lei Orgânica Municipal, faço saber que a Câmara de Vereadores aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - O art. 57 da Lei Municipal nº 1.992, de 01 de julho de 2016, passa a vigorar com a seguinte redação\n"
+      },
+      "art-0057": {
+       "label": "Art. 57",
+       "kind": "article",
+       "text": "Art. 57- A jornada de trabalho dos servidores públicos municipais será de 20 (vinte) ou 40 (quarenta) horas semanais, conforme o cargo ocupado e o respectivo nível de escolaridade, conforme Anexo V.\n§ 1º- A jornada de 20 (vinte) horas semanais se destina aos cargos de nível superior.\n§ 2º- A jornada de 40 (quarenta) horas semanais se destina a todos os cargos de níveis técnico, médio e fundamental.\n§ 3º- Os Técnicos em Radiologia obedecerão à jornada de trabalho específica, conforme legislação própria, assim como os demais cargos que possuírem jornada de trabalho especifica e regulamentada por Lei Federal.\n§ 4º- Em caso de extensão de Jornada de Trabalho, o município deverá oferecer ao servidor a retribuição pecuniária compatível com a extensão da jornada.\n§ 5º- A extensão da Jornada de Trabalho do Servidor será precedida de convocação CERTIFICAÇÃO DIGITAL: MKFEQ0FDRTA0Q0U2MTNENK Esta edição encontra-se no site oficial deste ente.\nESTADO DA BAHIA PREFEITURA MUNICIPAL DE JEQUIÉ SECRETARIA MUNICIPAL DE GOVERNO Prefeitura Municipal de Jequié - Praça Duque de Caxias, s/n, Jequiezinho, Jequié/BA: CEP: 45203-960: Fone 0800 808 0118: Email: governo@jequie.ba.gov.br formal, por ato motivado, contendo a justificativa e o interesse público da convocação, bem como a vantagem pecuniária que será acrescida aos seus vencimentos.\n§ 6º - Os servidores de cargo de nível superior que cumprirem jornada de 40 (quarenta) horas semanais terão acrescido aos seus vencimentos 100% (cem por cento) da tabela de vencimentos, subgrupo S.\n§ 7º- O pagamento da referida gratificação exclui o pagamento da hora extra para a complementação da carga horária de 40 (quarenta) horas semanais.\n§ 8º- A jornada de trabalho superior a 40 horas semanais será remunerada através de horas extras.\nArt. 2º - A carga horária do Anexo V da Lei Municipal nº 1.992, de 01 de julho de 2016, passa a vigorar em conformidade com a carga horária do Anexo I desta Lei, o qual estabelece a tabela referente às jornadas de trabalho de 40 (quarenta) para os cargos de níveis médio e técnico, e 20 (vinte) horas semanais para cargos de nível superior.\nArt. 3º - Ás jornadas de trabalho de 40 (quarenta) horas para os cargos de níveis médio e técnico, passa a vigorar com vencimentos em conformidade com o anexo II constante nesta Lei.\nArt. 4º - O Poder Executivo Municipal deverá, no prazo máximo de 90 (noventa) dias contados da publicação desta Lei, lançar edital convocando os servidores interessados para formalizarem sua adesão à nova jornada de trabalho, observados os critérios e procedimentos administrativos estabelecidos pela Secretaria Municipal de Administração.\nParágrafo único: Os servidores que não aderirem à nova jornada de trabalho permanecerão submetidos à carga horária atualmente exercida, seguindo os padrões de vencimentos constantes do anexo I da Lei nº 2.451/2025.\nCERTIFICAÇÃO DIGITAL: MKFEQ0FDRTA0Q0U2MTNENK Esta edição encontra-se no site oficial deste ente.\nESTADO DA BAHIA PREFEITURA MUNICIPAL DE JEQUIÉ SECRETARIA MUNICIPAL DE GOVERNO Prefeitura Municipal de Jequié - Praça Duque de Caxias, s/n, Jequiezinho, Jequié/BA: CEP: 45203-960: Fone 0800 808 0118: Email: governo@jequie.ba.gov.br\nArt. 5º - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nRegistre-se e Publique-se.\nSECRETARIA MUNICIPAL DE GOVERNO, EM 31 DE OUTUBRO DE 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.480, de 31 de outubro de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-02444",
+   "short": "Lei 2444/2025",
+   "title": "Lei nº 2.444, de 14 de abril de 2025",
+   "url": "https://sapl.jequie.ba.leg.br/norma/1714",
+   "first_law": "lei-2025-02444",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-14",
+     "source_url": "https://sapl.jequie.ba.leg.br/media/sapl/public/normajuridica/2025/1714/lei_no_2.444.2025.pdf",
+     "sha256": "adc76faab3ddfedbd20807a8a273461a5a189dc7e51b49a83e2b303253ce5d38",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.444- EM 14 DE ABRIL DE 2025.\n\"MODIFICA A LEI Nº 2.291 DE 19 DE ABRIL DE 2023 QUE \"CRIA O CONSELHO MUNICIPAL DE PROMOÇÃO DA IGUALDADE RACIAL - COMPIR E INSTITUI O FUNDO MUNICIPAL DE PROMOÇÃO DA IGUALDADE RACIAL E DÁ OUTRAS PROVIDÊNCIAS\".\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPITULO I DISPOSIÇÕES PRELIMINARES O PREFEITO DO MUNICÍPIO DE JEQUIÉ, ESTADO DA BAHIA, no uso de suas atribuições legais, faz saber que a Câmara de Vereadores aprovou, e eu sanciono a seguinte Lei.\nArt. 1º- O Conselho Municipal de Promoção da Igualdade Racial- COMPIR, órgão colegiado de caráter consultivo, deliberativo, normativo, ﬁscalizador e integrante da estrutura básica da Secretaria Municipal de Desenvolvimento Social, têm por ﬁnalidade propor, em âmbito municipal, políticas de promoção da igualdade racial com ênfase na população negra e outros segmentos étnicos da população jequieense, com o objetivo de combater o racismo, o preconceito e a discriminação racial e de reduzir as desigualdades raciais, inclusive no aspecto econômico e ﬁnanceiro, social, político e cultural, ampliando o processo de controle social sobre as referidas políticas, em atenção às previsões do Estatuto da Igualdade Racial (Lei nº 1.228/10).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## CAPITULO II DAS ATRIBUIÇÕES\nArt. 2º- O Conselho Municipal de Promoção da Igualdade Racial possui as seguintes atribuições:\nI.\nParticipar na elaboração de critérios e parâmetros para a formulação e implantação de metas e prioridades para assegurar as condições de igualdade à população negra e de outros segmentos étnicos da população brasileira, inclusive na articulação da proposta orçamentária do município;\nII.\nPropor estratégias de acompanhamento, avaliação e ﬁscalização, bem como a CERTIFICAÇÃO DIGITAL: QJRERKJGNJIZQTEWNDUYRU Esta edição encontra-se no site oficial deste ente.\nESTADO DA BAHIA PREFEITURA MUNICIPAL DE JEQUIÉ SECRETARIA MUNICIPAL DE GOVERNO Praça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - 45206-903 - Tel. 0800 801 0118;email: pmj@jequie.ba.gov.br participação no processo deliberativo de diretrizes das políticas de promoção da igualdade racial, fomentando a inclusão da dimensão racial nas políticas públicas desenvolvidas em âmbito municipal;\nIII.\nApreciar anualmente a proposta orçamentária da Secretaria Municipal de Desenvolvimento Social e sugerir prioridades na alocação de recursos;\nIV.\nApoiar a Secretaria Municipal de Desenvolvimento Social na articulação com outros órgãos da administração pública municipal e os governos estadual, federal e do Distrito Federal;\nV.\nRecomendar a realização de estudos, debate e pesquisas sobre a realidade da situação da população negra e de outros segmentos étnicos da população municipal, com vistas a contribuir na elaboração de propostas de políticas públicas que visem à promoção de igualdade racial e à eliminação de todas as formas de preconceito e discriminação;\nVI.\nPropor a realização de conferências municipais de promoção de igualdade racial, bem como participar de eventos que tratem de políticas públicas de interesse da população negra e de outros segmentos étnicos da população brasileira;\nVII.\nZelar pelas deliberações das conferências municipais de promoção da igualdade racial;\nVIII.\nPropor o desenvolvimento de programas e projetos de capacitação sobre as relações raciais no âmbito da administração publica;\nIX.\nArticular-se com órgãos e entidades públicos e privados não representados no CNPIR, visando fortalecer o intercâmbio para a promoção da igualdade racial:\nX.\nArticula-se com entidades e organizações do movimento social negro e de outros segmentos étnicos da população brasileira, conselhos estaduais e municipais da comunidade negra, bem como de outros conselhos setoriais para ampliar a cooperação mútua e estabelecer estratégias comuns para a implantação de ações da política de igualdade racial;\nXI.\nPropor, em parceria com organismos governamentais e não- governamentais, nacionais e internacionais, a identiﬁcação de sistemas de indicadores, no sentido de estabelecer metas e procedimentos, com bases nesses índices, para monitorar a aplicação das atividades relacionadas com a promoção da igualdade racial;\nCERTIFICAÇÃO DIGITAL: QJRERKJGNJIZQTEWNDUYRU Esta edição encontra-se no site oficial deste ente.\nESTADO DA BAHIA PREFEITURA MUNICIPAL DE JEQUIÉ SECRETARIA MUNICIPAL DE GOVERNO Praça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - 45206-903 - Tel. 0800 801 0118;email: pmj@jequie.ba.gov.br\nXII.\nZelar pelos direitos culturais da população negra, especialmente pela preservação da memória e das tradições africanas e afro-brasileiras, bem como pela diversidade cultural, constitutiva da formação histórica e social do povo brasileiro;\nXIII.\nZelar, acompanhar e propor medidas de defesa de direitos de indivíduos e grupos étnico raciais afetados por discriminação racial e demais formas de intolerância;\nXIV. Propor a atualização da legislação relacionada com as atividades de promoção da igualdade racial;\nXV.\nDeﬁnir suas diretrizes e programas de ação;\nXVI. Elaborar, aprovar o regimento interno e decidir sobre as alterações propostas por seus membros.\nXVII. Deliberar sobre políticas públicas e diretrizes para promoção da igualdade racial no âmbito municipal;\nXVIII. Receber encaminhar e monitorar denúncias ou queixas discriminação em razão de raça, cor, etnia, religião ou procedência nacional ocorridas no território do Município;\nXIX. Fomentar o desenvolvimento de programas educativos, visando à promoção da igualdade racial;\nXX.\nPromover trabalhos, emitir pareceres, realizar estudos, pesquisas sobre temáticas atinentes à igualdade racial no município de Jequié;\nXXI. Propor campanhas informativas, cursos e outros eventos objetivando a promoção da igualdade racial;\nXXII. Propor a cooperação de firmar convênios com órgão federais, estaduais e municipais na consecução de meios destinados à promoção da igualdade racial;\nXXIII. Fomentar o intercâmbio com outras organizações congêneres nacionais e internacionais, e a contribuição com iniciativas pertinentes à promoção da igualdade racial;\nXXIV. Recomendar e colaborar com o aperfeiçoamento dos serviços públicos notadamente no que concerne à adequação profissional e cívica de seus integrantes, com vistas à conciliação entre o exercício das funções administrativas e o respeito à diversidade étnico-racial;\nCERTIFICAÇÃO DIGITAL: QJRERKJGNJIZQTEWNDUYRU Esta edição encontra-se no site oficial deste ente.\nESTADO DA BAHIA PREFEITURA MUNICIPAL DE JEQUIÉ SECRETARIA MUNICIPAL DE GOVERNO Praça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - 45206-903 - Tel. 0800 801 0118;email: pmj@jequie.ba.gov.br\nXXV. Pugnar pelo cumprimento das normas internacionais, nacionais, estaduais e municipais sobre promoção da igualdade racial e pela atualização da legislação municipal;\nXXVI. Promover canais de diálogo com a sociedade civil;\nXXVII. Pronunciar-se, por deliberação expressa de seus integrantes, através de Moção, sobre situações que envolvam a promoção da igualdade;\nXXVIII. Participar na elaboração do Plano Municipal de Políticas Públicas de promoção da igualdade racial em consonância com as conclusões das Conferências Municipal, Estadual e Nacional e com os Planos e Programas contemplados no Orçamento Público;\nXXIX. Instituir comissões ou grupos de trabalhos;\nXXX. Elaborar e apresentar, anualmente relatório circunstanciado de todas as atividades desenvolvidas pelo Conselho no período, dando ampla divulgação ao mesmo de forma a prestar contas de suas atividades à sociedade;\nParágrafo Único - Fica facultado ao COMPIR propor a realização de seminários ou encontros regionais sobre temas constitutivos de sua agenda, bem como estudo sobre a deﬁnição de convênios na área da promoção da igualdade racial a serem ﬁrmados pela Secretaria Municipal de Desenvolvimeto Social com organismos nacionais e internacionais públicos e privados.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º- Para cumprir suas finalidades institucionais, o COMPIR, no exercício das respectivas atribuições, poderá:\nI - Solicitar aos órgãos públicos municipais e estaduais integrantes da rede de serviços de promoção da igualdade racial, certidões, atestados, informações, cópias de documentos e de expedientes ou processos administrativos;\nII - Propor à autoridade competente de qualquer nível a instauração de sindicâncias, inquéritos e processos administrativos ou judiciais para apuração de responsabilidade pela discriminação em razão da raça, cor, etnia, religião ou procedência nacional;\nIII - Incidir sobre o orçamento público municipal, em suas fases e etapas, visando à destinação de recursos para a implementação de políticas públicas de promoção da igualdade racial;\nIV - Apresentar um plano orçamentário para o seu funcionamento;\nCERTIFICAÇÃO DIGITAL: QJRERKJGNJIZQTEWNDUYRU Esta edição encontra-se no site oficial deste ente.\nESTADO DA BAHIA PREFEITURA MUNICIPAL DE JEQUIÉ SECRETARIA MUNICIPAL DE GOVERNO Praça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - 45206-903 - Tel. 0800 801 0118;email: pmj@jequie.ba.gov.br V - Solicitar à Secretaria Municipal de Desenvolvimento Social de adoção de medidas para seu pleno funcionamento.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## CAPITULO III DA COMPOSIÇÃO\nArt. 4º- O COMPIR será integrado por membros titulares e respectivos suplentes, compreendendo representantes dos seguintes órgãos e entidades:\nPODER PÚBLICO I - Secretaria Municipal de Desenvolvimento Social: 01 titular e 01 integrante suplente, a serem indicados pelo titular da Pasta;\nII - Secretaria Municipal de Cultura e Turismo: 01 titular e 01 integrante suplente, a serem indicados pelo titular da Pasta;\nIII - Secretaria Municipal de Educação: 01 titular e 01 integrante suplente, a serem indicados pelo titular da Pasta;\nIV - Secretaria Municipal de Esporte e Lazer: 01 titular e 01 integrante suplente, a serem indicados pelo titular da Pasta;\nV - Secretaria Municipal de Saúde: 01 titular e 01 integrante suplente, a serem indicados pelo titular da Pasta;\nVI - Secretaria Municipal de Desenvolvimento Econômico: 01 titular e 01 integrante suplente, a serem indicados pelo titular da Pasta;\nVII - Secretaria Municipal de Agricultura e Meio Ambiente: 01 titular e 01 integrante suplente, a serem indicados pelo titular da Pasta;\nVIII - Representantes das Instituições de Ensino Superior com pesquisa e extensão na área: 01 titular e 01 integrante suplente, a serem indicados pelo titular da Pasta;\nSOCIEDADE CIVIL\nI.\n(02) Representantes Comunidades tradicionais(Quilombolas, Caboclos, Caiçaras, Extrativistas, Indígenas, Jangadeiros, Pescadores, Ribeirinhos, Seringueiros e Ciganos);\nCERTIFICAÇÃO DIGITAL: QJRERKJGNJIZQTEWNDUYRU Esta edição encontra-se no site oficial deste ente.\nESTADO DA BAHIA PREFEITURA MUNICIPAL DE JEQUIÉ SECRETARIA MUNICIPAL DE GOVERNO Praça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - 45206-903 - Tel. 0800 801 0118;email: pmj@jequie.ba.gov.br\nII.\n(01) Sindicatos/Congeneres;\nIII.\n(01) Representantes dos movimentos sociais antiracista, pelos direitos humanos e igualdade racial;\nIV.\n(01) representante das associações de LGBTQI+;\nV.\n(01) Representante dos movimentos culturais afros;\nVI.\n(02) Representantes das entidades religiosas com atuação reconhecida no combate ao racismo e intolerância religiosa(Católica, Matrizes africanas, Evangélicos e Espiritas);\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º- O Conselho Municipal de Promoção da Igualdade Racial será composto por integrantes e respectivos suplentes, dos quais 50% (cinquenta por cento) serão representantes do Poder Público e 50% (cinquenta por cento) serão representantes da sociedade civil organizada.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º- A representação da sociedade civil organizada será composta por representantes titulares e respectivos suplentes das entidades da sociedade civil organizada, constituídas e em funcionamento (há mais de um (01) ano) no âmbito do Município, obrigatoriamente ligadas à promoção da igualdade racial.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º- Os representantes da Sociedade Civil Organizada serão escolhidos em Assembleia especificamente convocada para este fim.\nParágrafo único - O Regimento Interno disporá sobre as normas para habilitação e realização das eleições dos integrantes oriundos da sociedade civil organizada.\n§ 1º - Os Conselheiros titulares e os suplentes representantes dos órgãos governamentais e entidades não-governamentais serão nomeados pelo Chefe do poder Executivo Municipal, para um mandato de 02 (dois) anos, permitida uma recondução por igual período.\n§ 2º - Poderão ser convidados a participar das reuniões do COMPIR, a juízo do seu Presidente, personalidades e representantes de órgãos e entidades públicos e privados, dos poderes Legislativo e Judiciário, bem como outros técnicos, sempre que da pauta constar temas de suas áreas de atuação.\n§ 3º - Nos impedimentos, por motivos justiﬁcados, dos membros titulares, serão convocados os seus suplentes.\nCERTIFICAÇÃO DIGITAL: QJRERKJGNJIZQTEWNDUYRU Esta edição encontra-se no site oficial deste ente.\nESTADO DA BAHIA PREFEITURA MUNICIPAL DE JEQUIÉ SECRETARIA MUNICIPAL DE GOVERNO Praça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - 45206-903 - Tel. 0800 801 0118;email: pmj@jequie.ba.gov.br\n§ 4º - Manifestada a necessidade, os membros do COMPIR poderão se fazer acompanhar de um assessor técnico nas suas reuniões.\n§ 5º - A Presidência e a Vice-Presidência serão eleitos através de voto por maioria absoluta, sendo alternado o cargo de Presidência e Vice-Presidência entre Poder Público e Sociedade Civil dentro de uma mesma gestão, ficando um ano para cada mandato, sem recondução.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º- Os membros deste Conselho poderão perder o mandato, antes do prazo de dois anos, nos seguintes casos:\nI - Por renúncia;\nII - Pela ausência imotivada em três reuniões consecutivas do COMPIR; e III - Pela pratica de ato incompativel com a função de conselheiro, por decisão da maioria absoluta dos membros do COMPIR.\nParágrafo Único - No caso de perda do mandato, será designado novo conselheiro para a titularidade da função.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º- As reuniões ordinárias do COMPIR, ressalvadas as situações de excepcionalidade, deverão ser convocadas com antecedência mínima de sete dias úteis, com pauta previamente comunicada aos seus integrantes.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10- O COMPIR formalizará suas deliberações por meio de resoluções, que serão publicadas no Diário Oﬁcial do Municipio de Jequié/BA.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11- O COMPIR poderá instituir grupos temáticos e comissões, de caráter permanente ou temporário, destinados ao estudo e elaboração de propostas sobre temas especíﬁcos, a serem submetidos à sua composição plenária, deﬁnido, no ato de criação desses colegiados, seus objetivos especíﬁcos, sua composição e prazo para conclusão dos trabalhos.\n§ 1º - Sempre que possível, os grupos temáticos e as comissões serão coordenados por representantes das populações ou segmentos étnicos de que tratam.\n§ 2º - O COMPIR poderá convidar para participar dos grupos temáticos e das comissões representantes de órgãos e entidades públicos e privados e dos Poderes Legislativo e Judiciário.\nCERTIFICAÇÃO DIGITAL: QJRERKJGNJIZQTEWNDUYRU Esta edição encontra-se no site oficial deste ente.\nESTADO DA BAHIA PREFEITURA MUNICIPAL DE JEQUIÉ SECRETARIA MUNICIPAL DE GOVERNO Praça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - 45206-903 - Tel. 0800 801 0118;email: pmj@jequie.ba.gov.br\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12- Poderão assistir as reuniões ordinárias ou extraordinárias do COMPIR, bem como dos seus grupos temáticos e comissões, cidadãos convidados pelo Presidente ou por deliberação majoritária dos membros do colegiado, ou ainda, respectivamente, pelo coordenador do grupo ou da comissão.\n"
+      },
+      "art-0013": {
+       "label": "Art. 13",
+       "kind": "article",
+       "text": "Art. 13- O Regimento Interno do Conselho Municipal de Promoção da Igualdade Racial deverá ser elaborado, no prazo de 02 meses logo após a posse dos conselheiros.\n"
+      },
+      "art-0014": {
+       "label": "Art. 14",
+       "kind": "article",
+       "text": "Art. 14- O desempenho da função de integrante do Conselho Municipal de Promoção da Igualdade Racial, que não tem qualquer remuneração ou percepção de gratificação, será considerado serviço relevante prestado ao Município, com seu exercício prioritário, justificadas as ausências a qualquer outro serviço, desde que determinadas pelas atividades próprias do Conselho.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15- Todas as reuniões do Conselho Municipal de Conselho Municipal de Promoção da Igualdade Racial serão abertas à participação de quaisquer pessoas interessadas\n"
+      },
+      "art-0016": {
+       "label": "Art. 16",
+       "kind": "article",
+       "text": "Art. 16- A participação nas atividades do COMPIR, dos grupos temáticos e das comissões será considerada função relevante e não será remunerada.\nParágrafo Único - Será expedido pelo COMPIR aos interessados, quando requerido, certiﬁcado de participação nas atividades do Conselho, dos grupos temáticos e das comissões.\n"
+      },
+      "art-0017": {
+       "label": "Art. 17",
+       "kind": "article",
+       "text": "Art. 17- O regimento interno do COMPIR será aprovado por resolução, e suas posteriores alterações deverão ser formalizadas ao Presidente do Conselho, que as submeterá à decisão do colegiado.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18- A Secretaria Municipal de Desenvolvimento Social submeterá ao Prefeito Municipal, no prazo de até quarenta e cinco dias, a contar da publicação deste Decreto, os nomes dos membros do COMPIR, a que se refere o art. 3º desta Lei.\n"
+      },
+      "art-0019": {
+       "label": "Art. 19",
+       "kind": "article",
+       "text": "Art. 19- Os integrantes do Conselho Municipal de Promoção da Igualdade Racial serão nomeados por Decreto.\n"
+      },
+      "art-0020": {
+       "label": "Art. 20",
+       "kind": "article",
+       "text": "Art. 20- O apoio administrativo e os meios necessários à execução dos trabalhos do COMPIR, dos grupos temáticos e das comissões serão prestados pela Secretaria Municipal de Desenvolvimento Social.\nCERTIFICAÇÃO DIGITAL: QJRERKJGNJIZQTEWNDUYRU Esta edição encontra-se no site oficial deste ente.\nESTADO DA BAHIA PREFEITURA MUNICIPAL DE JEQUIÉ SECRETARIA MUNICIPAL DE GOVERNO Praça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - 45206-903 - Tel. 0800 801 0118;email: pmj@jequie.ba.gov.br\n"
+      },
+      "art-0021": {
+       "label": "Art. 21",
+       "kind": "article",
+       "text": "Art. 21- A Secretaria Municipal de Desenvolvimento Social prestará todo o apoio técnico, administrativo e de infraestrutura, necessários ao pleno funcionamento do Conselho Municipal de Conselho Municipal de Promoção da Igualdade Racial.\n"
+      },
+      "art-0022": {
+       "label": "Art. 22",
+       "kind": "article",
+       "text": "Art. 22- Para o cumprimento de suas funções, o COPIR contará com recursos orçamentários e ﬁnanceiros consignados no orçamento da Secretaria Municipal de Desenvolvimento Social.\n"
+      },
+      "art-0023": {
+       "label": "Art. 23",
+       "kind": "article",
+       "text": "Art. 23- As dúvidas e os casos omissos nesta Lei serão resolvidos pelo Presidente do COMPIR, ad referendum do Colegiado.\n"
+      },
+      "art-0024": {
+       "label": "Art.24",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DO FUNDO MUNICIPAL DE PROMOÇÃO DA IGUALDADE RACIAL (FMPIR)\nArt.24 - Fica criado o FUNDO MUNICIPAL DE PROMOÇÃO DA IGUALDADE RACIAL (FMPIR), instrumento de captação, repasse e aplicação de recursos destinados a propiciar suporte financeiro para a implantação, manutenção e desenvolvimento de planos, programas, projetos e ações voltados para o público da população negra, e outros segmentos étnicos no Município de Jequié-BA.\n"
+      },
+      "art-0025": {
+       "label": "Art. 25",
+       "kind": "article",
+       "text": "Art. 25 - Constituirão receitas do FUNDO MUNICIPAL DE PROMOÇÃO DA IGUALDADE RACIAL (FMPIR)\nI.\nDotação orçamentária da União, do Estado e Município;\nII.\nAs resultantes de doações do Setor Privado, pessoas físicas ou jurídicas;\nIII.\nOs rendimentos eventuais, inclusive de aplicações financeiras dos recursos disponíveis;\nIV.\nAs advindas de acordos e convênios;\nV.\nOs auxílios, legados, valores, contribuições e doações, inclusive de bens móveis e imóveis, que lhe forem destinados por pessoas físicas ou jurídicas públicas ou privadas, nacionais ou internacionais;\nVI.\nProdutos de aplicações financeiras dos recursos disponíveis;\nVII.\nOutras receitas lícitas destinadas ao referido Fundo.\n"
+      },
+      "art-0026": {
+       "label": "Art. 26",
+       "kind": "article",
+       "text": "Art. 26 - O FUNDO MUNICIPAL DE PROMOÇÃO DA IGUALDADE RACIAL (FMPIR) ficará vinculado diretamente à Secretaria Municipal de Desenvolvimento Social, tendo sua destinação liberada através de projetos, programas e atividades previstos no plano de ação e aplicação aprovado pelo Conselho Municipal de Promoção da Igualdade Racial.\nCERTIFICAÇÃO DIGITAL: QJRERKJGNJIZQTEWNDUYRU Esta edição encontra-se no site oficial deste ente.\nESTADO DA BAHIA PREFEITURA MUNICIPAL DE JEQUIÉ SECRETARIA MUNICIPAL DE GOVERNO Praça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - 45206-903 - Tel. 0800 801 0118;email: pmj@jequie.ba.gov.br\n§1º- Será aberta conta bancária específica em instituição financeira oficial, sob a denominação \"FUNDO MUNICIPAL DE PROMOÇÃO DA IGUALDADE RACIAL (FMPIR)\", para movimentação dos recursos financeiros do Fundo, sendo elaborado, mensalmente balancete, demonstrativo da receita e da despesa, que deverá ser publicado na imprensa oficial, após apresentação e aprovação do Conselho Municipal de Promoção da Igualdade Racial.\n§2º- A contabilidade do Fundo tem por objetivo evidenciar a sua situação financeira e patrimonial, observados os padrões e normas estabelecidas na legislação pertinente.\n§3º- O gerente do Fundo Municipal de Promoção da Igualdade Racial do município de Jequié, será escolhido dentre os membros do Conselho Municipal de Promoção da Igualdade Racial. Sendo, o gerente do fundo, responsável por:\na) Solicitar à Secretaria Municipal de Desenvolvimento Social a aplicação dos recursos;\nb) Submeter ao Conselho Municipal de Promoção da Igualdade Racial demonstrativo contábil da movimentação financeira do Fundo;\nc) Outras atividades indispensáveis para o gerenciamento do Fundo\n§4º- O Chefe do Poder Executivo Municipal, mediante decreto, no prazo de 90 dias da publicação desta Lei, estabelecerá as normas referentes à organização e operacionalização do Fundo Municipal de Promoção da Igualdade Racial.\n"
+      },
+      "art-0027": {
+       "label": "Art. 27",
+       "kind": "article",
+       "text": "Art. 27 - Altera a Tabela do Anexo Único da Lei 2.280/2023.\nCoordenador de Projetos, Execução e Controle Coordenar o planejamento, detalhamento, estimativa de custos e cronograma de Projetos;\nGerenciar a elaboração de relatórios técnicos da área; Coordenar a execução das atividades relativas a gestão de contratos; gerenciar Apas de Risco, Alteração em projetos;\nCoordenar a elaboração de pareceres e relatórios como forma subsidiar a administração na tomada de decisões.\nNível Médio ou Técnico em Engenharia.\nCERTIFICAÇÃO DIGITAL: QJRERKJGNJIZQTEWNDUYRU Esta edição encontra-se no site oficial deste ente.\nESTADO DA BAHIA PREFEITURA MUNICIPAL DE JEQUIÉ SECRETARIA MUNICIPAL DE GOVERNO Praça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - 45206-903 - Tel. 0800 801 0118;email: pmj@jequie.ba.gov.br\n"
+      },
+      "art-0028": {
+       "label": "Art. 28",
+       "kind": "article",
+       "text": "Art. 28 - Esta Lei entrará em vigor na data da sua publicação, revogadas as disposições em contrário.\nRegistre-se e Publique-se.\nSECRETARIA MUNICIPAL DE GOVERNO, EM 14 DE ABRIL DE 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.444, de 14 de abril de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-2025-02439",
+   "short": "Lei 2439/2025",
+   "title": "Lei nº 2.439, de 9 de abril de 2025",
+   "url": "https://sapl.jequie.ba.leg.br/norma/1715",
+   "first_law": "lei-2025-02439",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2025-04-09",
+     "source_url": "https://sapl.jequie.ba.leg.br/media/sapl/public/normajuridica/2025/1715/lei_no_2.439.2025.pdf",
+     "sha256": "58ea312a614eaee8d21c9e4041b7438a42c848eaa754b3332a691b73f1a4b3ef",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 2.439- EM 09 DE ABRIL DE 2025.\n\"DENOMINA DE CAMPO MARCIO OLIVEIRA FERNANDES (MOLA) LOCALIZADO NA PRAÇA DESEMBARGADOR ALBIANI, ENTRE AS RUAS P E L, NA URBIS IV, BAIRRO ESPÍRITO SANTO\".\nO PREFEITO MUNICIPAL DE JEQUIÉ - ESTADO DA BAHIA, faço saber que a Câmara Municipal de Jequié aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Denomina de Campo Marcio Oliveira Fernandes (Mola), localizado na Praça Desembargador Albiani, entre as ruas P e L, na Urbis IV, Bairro Espírito Santo.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O órgão competente do Poder Executivo Municipal tomará as providências cabíveis, como a colocação de uma placa identificadora, e que sejam feitas as comunicações necessárias aos Correios e Telégrafos, a Coelba e a Embasa, assim como aos seus moradores.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nRegistre-se e publique-se.\nSECRETARIA MUNICIPAL DE GOVERNO, EM 09 DE ABRIL DE 2025.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 2.439, de 9 de abril de 2025; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
