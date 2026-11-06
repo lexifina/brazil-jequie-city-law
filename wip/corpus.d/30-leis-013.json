@@ -1,0 +1,580 @@
+{
+ "country": {
+  "code": "BR-BA-JEQUIE",
+  "name": "Jequié",
+  "slug": "brazil-jequie-city",
+  "lang": "pt",
+  "tz": "America/Bahia",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Jequié (SAPL)",
+   "email": "sapl@jequie.ba.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Jequié, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.jequie.ba.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Jequié, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.jequie.ba.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Jequié, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.jequie.ba.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "1 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-2016-01992": {
+   "label": "Lei nº 1.992, de 1 de julho de 2016",
+   "title": "DISPÕE SOBRE A CRIAÇÃO DO PLANO DE CARGOS, CARREIRA E REMUNERAÇÃO DOS SERVIDORES PÚBLICOS DO MUNICÍPIO DE JEQUIÉ - BAHIA E DÁ OUTRAS PROVIDÊNCIAS",
+   "kind": "law",
+   "enacted": "2016-07-01",
+   "published": null,
+   "url": "https://sapl.jequie.ba.leg.br/norma/337",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-2016-01992",
+   "short": "Lei 1992/2016",
+   "title": "Lei nº 1.992, de 1 de julho de 2016",
+   "url": "https://sapl.jequie.ba.leg.br/norma/337",
+   "first_law": "lei-2016-01992",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "2016-07-01",
+     "source_url": "https://sapl.jequie.ba.leg.br/media/sapl/public/normajuridica/2016/337/lei_no_1.992__plano_de_cargos_funcionarios.pdf",
+     "sha256": "ba1f995310484a65111ffc4079b889c7144025a74ebb2ce3a87fd0258efaf816",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI Nº 1.992 - EM 01 DE JULHO DE 2016.\n\"DISPÕE SOBRE A CRIAÇÃO DO PLANO DE CARGOS, CARREIRA E REMUNERAÇÃO DOS SERVIDORES PÚBLICOS DO MUNICÍPIO DE JEQUIÉ-BAHIA E DÁ OUTRAS PROVIDÊNCIAS\".\nO PREFEITO DO MUNICÍPIO DE JEQUIÉ - ESTADO DA BAHIA, no uso de suas atribuições legais, faço saber que a Câmara Municipal de Vereadores aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "## CAPÍTULO I DISPOSIÇÕES PRELIMINARES\nArt. 1º -Esta Lei institui o Plano de Cargos, Carreira e Remuneração dos servidores públicos do Poder Executivo, da Administração Pública Direta e Indireta, Autarquias e Fundações Públicas e do Poder Legislativo do Município de Jequié/BA, sob o regime jurídico estatutário previsto na Lei Municipal nº 1.188/91 e alterações posteriores.\n§ 1º - O sistema de carreira que abrange os servidores instituídos por esta norma destina-se a organizar os cargos públicos de provimento efetivo estatutário, fundamentado nos princípios da legalidade impessoalidade, moralidade, publicidade, eficiência e, também, na valorização da atividade administrativa, na profissionalização do servidor público, no estímulo ao desenvolvimento profissional e na qualificação funcional, com a finalidade de assegurar a eficácia e a continuidade do serviço público, visando à implantação de um método transparente de remuneração e de desenvolvimento nas carreiras.\n§ 2º - Os dispositivos desta Lei não se aplicam aos Professores do Magistério Municipal, Agentes Comunitários de Saúde e Agentes de Combate as Endemias, por estarem submetidos à Legislação específica.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "## Seção I Dos Princípios e Objetivos\nArt. 2º - O Plano de Cargos, Carreira e Remuneração, instituído por esta Lei, tem por objetivo a valorização do servidor através da equidade de oportunidades de desenvolvimento proﬁssional, associando a evolução funcional a um sistema Praça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br permanente de capacitação e avaliação, como forma de melhorar a gestão pública, a eﬁciência e a qualidade dos serviços prestados à população, fundamentadas nos princípios e diretrizes de:\nI.\nconcurso público de provas ou de provas e títulos, como única forma de ingresso no serviço público para o exercício de cargo de provimento efetivo;\nII.\nvalorização, profissionalização e o desenvolvimento profissional do servidor público de modo a possibilitar o estabelecimento de trajetória das carreiras, mediante ascensão profissional;\nIII.\nadoção de uma sistemática de remuneração harmônica e justa, que associe capacitações, avaliações e progressões periódicas, permitindo a valorização da contribuição de cada servidor para o alcance das metas e objetivos institucionais;\nIV.\ngestão partilhada, entendida como a participação de seus integrantes na formulação e gestão deste Plano, através de mecanismos legitimamente constituídos;\nV.\neducação permanente, como um dos pré-requisitos para progressão funcional, com oferta contínua de capacitação aos servidores municipais, voltada para o desenvolvimento das suas potencialidades e habilidades proﬁssionais, bem como para a melhoria da eﬁciência da máquina pública e da qualidade dos serviços prestados à população;\nVI.\nmobilidade, nos limites legais vigentes, por meio da articulação de cargos, especialidades e carreiras com os diversos ambientes organizacionais da Administração, respeitando processo transparente, como forma democrática de mobilidade dos servidores públicos para alcançarem o local desejado por eles;\nVII.\ncompromisso solidário, compreendendo que o Plano é um instrumento ﬁrmado entre os gestores e servidores em prol da valorização proﬁssional, da qualidade eﬁciência na prestação dos serviços públicos municipais;\nVIII.\navaliação de desempenho e aquisição de competências, como processo pedagógico focado no desenvolvimento proﬁssional e institucional;\nIX.\nreconhecimento dos saberes, não instituídos, resultantes da atuação proﬁssional no exercício das atribuições do cargo, como importante fator para a evolução funcional.\nPraça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "## Seção II Dos Conceitos\nArt. 3º - Para os fins desta Lei Complementar considera-se:\nI - Servidor Público: pessoa legalmente investida em cargo público;\nII - Cargo Público: é unidade funcional básica com atribuições e responsabilidades atreladas ao servidor público e que tem como característica essencial a sua criação por lei, em número certo, com denominação própria e pagamento pelo Município, com provimento em caráter permanente ou temporário;\nIII - Cargo em Comissão: unidade temporária de trabalho com denominação própria, criada por lei, com número certo, que implica na assunção, pelo seu titular, de um conjunto de atribuições e responsabilidades de direção, chefia e assessoramento, de livre nomeação e exoneração, nos termos dos incisos II e V do artigo 37 da Constituição Federal, incisos III e VI do artigo 16 da Lei Orgânica Municipal;\nIV - Carreira: é a trajetória profissional estabelecida para cada um dos cargos efetivos abrangidos por esta Lei, organizados conforme as suas especialidades, classes e níveis através do encadeamento de referências;\nV - Quadro: conjunto de carreiras do serviço público municipal de Jequié/BA;\nVI - Função Gratificada: é a soma das atribuições, responsabilidades e encargos de Chefia e Assessoramento, a serem exercitadas, privativamente, em caráter transitório por servidor designado e dispensado por decisão do Chefe do Poder Executivo Municipal;\nVII - Cargo Efetivo: unidade institucional com denominação própria, criada por lei, com número certo, que implica no desempenho pelo seu titular de um conjunto de atribuições e responsabilidades, provido por meio de concurso público;\nVIII- Grupo Ocupacional: conjunto de cargos efetivos e classes isoladas, reunidas segundo a correlação e afinidade entre atividades de cada uma, a natureza do trabalho ou o grau de conhecimento necessário ao exercício das respectivas atribuições, divididos em subgrupos formados por letras;\nIX - Quadro de Pessoal: é o conjunto de cargos que integram as partes permanentes e transitórias, regidas pelo Estatuto dos Servidores Públicos do Município de Jequié, ocupados por servidores efetivos comissionados ou não, sendo:\na) Parte Permanente: compreendida pelos servidores que, atendam a todos os Praça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br requisitos previstos nesta Lei, para o exercício do cargo em que forem enquadrados, de caráter definitivo;\nb) Parte Transitória: compreendida pelos servidores que, no momento da implementação desta Lei, estejam enquadrados no quadro de carreiras, ocupantes de cargos que serão progressivamente extintos com a vacância;\nX - Referência: é o conjunto de algarismos e letras que designa o vencimento dos servidores, passível de mudanças através de ascensão profissional, formado por:\na) Nível: é cada faixa da escala crescente de vencimentos básicos, decorrente da capacitação, escolaridade e titulação representada por letras de A a D;\nb) Classe: é o vencimento básico representado por números de 1 a 15, sendo este último o final da carreira em que o servidor poderá estar enquadrado, segundo tempo de serviço.\nXI - Subgrupo: o conjunto de cargos públicos, vinculados a uma mesma tabela de vencimento, representado por letras e números;\nXII - Vencimento: é a retribuição pecuniária pelo exercício de cargo público, com valor fixado em lei;\nXIII - Remuneração: é o vencimento do cargo, acrescido das demais vantagens pecuniárias, permanentes ou temporárias, estabelecidas em lei;\nXIV - Enquadramento: é a passagem do servidor efetivo, através de ato próprio do Chefe do Poder Executivo, dos cargos em que se encontram legalmente investidos para cargos correlatos da presente Lei, nos termos e condições nela exigidas, que se rege por suas disposições e se integra ao quadro de pessoal, para todos os efeitos de direito;\nXV - Promoção: consiste na passagem do servidor de um nível para outro, níveis A, B, C e D, mediante conclusão de grau de escolaridade, cursos profissionalizantes, conclusão do ensino médio, técnico, graduação, pós‐graduação lato sensu e stricto sensu;\nXVI - Progressão: consiste na passagem do servidor de uma classe para outra, mediante efetivo exercício na administração pública do município de Jequié - Bahia, a cada 24(vinte e quatro) meses.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "## Seção III Do Estágio Probatório Praça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\nArt. 4º - O estágio probatório é uma obrigação a que deve ser submetido o servidor público, em homenagem ao princípio da eficiência, para demonstrar, na prática, que tem aptidão para o cargo ao qual foi selecionado em concurso público, com duração de 36 (trinta e seis) meses a partir da data em que o servidor iniciou o exercício das atividades do cargo.\n§ 1º - O servidor que tiver uma avaliação insatisfatória no estágio probatório não poderá ser exonerado automaticamente, pois tem o direito constitucional ao contraditório e a ampla defesa, através de pertinente Processo Administrativo.\n§ 2º - Depois de assegurado o direito de defesa e do contraditório e ratificado que o servidor não merece continuar no serviço público, a Administração Pública passa a ter o poder‐dever de exonerá‐lo. Trata‐se de um ato vinculado.\n§ 3º - Tal ato administrativo deverá ser devidamente motivado com a indicação dos fatos e fundamentos jurídicos de forma explícita, clara e congruente, podendo consistir em declaração de concordância com fundamentos de anteriores pareceres, informações, decisões ou propostas, que, neste caso, serão parte integrante do ato.\n§ 4º - Para o cômputo do período de 36 (trinta e seis) meses do Estágio Probatório, é válido apenas o tempo de efetivo exercício no cargo no Município de Jequié-Bahia, não sendo computado o tempo de serviço, prestado:\na) em outro cargo;\nb) em outra entidade pública sob qualquer vínculo;\nc) a título provisório, em qualquer outra função ou cargo.\n§ 5º - O período de estágio probatório de 36 (trinta e seis) meses se aplicará aos servidores que ingressarem no serviço público municipal após a vigência da presente lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - A Nomeação para cargo de provimento efetivo e entrada em exercício no cargo é considerado requisito básico do estágio probatório.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - A partir do efetivo ingresso no exercício do cargo a que o servidor fora devidamente aprovado e nomeado, serão realizadas 06 (seis) avaliações, sendo uma a cada semestre. Quatro meses antes de findo o período do estágio probatório, será realizado a 6ª avaliação, que será submetida à homologação da autoridade competente.\nO formulário de avaliação de desempenho é encaminhado à chefia pela Secretaria Municipal de Administração.\nPraça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\n§ 1º - A secretaria Municipal de Administração é a responsável pela coordenação da avaliação do estágio probatório.\n§ 2º - Na primeira e última avaliação, a Secretaria Municipal de Administração, através de comissão instituída para tal fim, realizará entrevista com o servidor. Em caso de necessidade, durante o período do estágio probatório, poderão ser realizadas outras entrevistas e adotadas as medidas necessárias.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Durante o período de estágio probatório serão avaliadas a aptidão e a capacidade do servidor para o exercício do cargo, observados os fatores:\nresponsabilidade, organização/planejamento, iniciativa/decisão, disciplina, qualidade do trabalho, comunicação, racionalização, confiabilidade e cooperação.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - O servidor será aprovado no estágio probatório se obtiver como resultado final a média aritmética igual ou superior a 70% dos pontos possíveis nas avaliações a que for submetido.\n"
+      },
+      "art-0009": {
+       "label": "Art. 9º",
+       "kind": "article",
+       "text": "Art. 9º - Ao servidor em estágio probatório somente poderão ser concedidas licenças e afastamentos: para tratamento da própria saúde, por motivo de doença em pessoa da família e linhagem de ascendência, descendência ou colateral, por motivo de afastamento do cônjuge ou companheiro, para o serviço militar, para atividade política, para o exercício de mandato eletivo, para estudo ou missão no exterior, para servir em organismo internacional.\n"
+      },
+      "art-0010": {
+       "label": "Art. 10",
+       "kind": "article",
+       "text": "Art. 10 - O servidor em estágio probatório poderá exercer quaisquer cargos de provimento em comissão ou funções de direção, chefia ou assessoramento no órgão ou entidade de lotação, mediante ato de nomeação por parte do Poder Executivo.\n"
+      },
+      "art-0011": {
+       "label": "Art. 11",
+       "kind": "article",
+       "text": "Art. 11 - O estágio probatório ficará suspenso durante as licenças: para tratamento da própria saúde, por motivo de doença em pessoa da família; acompanhamento de cônjuge ou companheiro que foi deslocado para outro ponto do território nacional, para o exterior ou para o exercício de mandato eletivo, classista e dos Poderes Executivo e Legislativo (prazo indeterminado e sem remuneração); para atividade política e para servir em organismo internacional, bem assim na hipótese de participação em curso de formação, e será retomado a partir do término do impedimento.\nParágrafo único - Quando se tratar de mandato classista o estágio probatório só ficará suspenso se o servidor for afastado do serviço em tempo integral.\n"
+      },
+      "art-0012": {
+       "label": "Art. 12",
+       "kind": "article",
+       "text": "Art. 12 - O servidor que durante o estágio probatório for aprovado em outro concurso público municipal, não poderá aproveitar o tempo anteriormente prestado naquele estágio para esta nova situação.\nPraça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\n"
+      },
+      "art-0013": {
+       "label": "Art.13",
+       "kind": "article",
+       "text": "Art.13 - O servidor que já adquiriu estabilidade no serviço público municipal e que se encontra submetido a estágio probatório em razão de um novo provimento poderá ser computado para efeito de progressão e promoção no novo cargo.\n"
+      },
+      "art-0014": {
+       "label": "Art.14",
+       "kind": "article",
+       "text": "Art.14 - O servidor em estágio probatório poderá participar de treinamento de curta duração, desde que seja de interesse do órgão ou entidade, necessário ao desempenho das atribuições do cargo para o qual foi nomeado e não prejudique a realização da avaliação de desempenho a que deve ser submetido.\n"
+      },
+      "art-0015": {
+       "label": "Art. 15",
+       "kind": "article",
+       "text": "Art. 15 - No caso de ocorrer lotação provisória de servidor em estágio probatório, a avaliação de desempenho deverá ser efetuada pelo órgão ou entidade no qual o servidor estiver em exercício, de acordo com as orientações do seu órgão de origem.\n"
+      },
+      "art-0016": {
+       "label": "Art.16",
+       "kind": "article",
+       "text": "Art.16 - A Secretaria de Administração é a responsável pelo acompanhamento da execução da avaliação de desempenho em estágio probatório e pela Comissão Permanente de Avaliação e Desempenho que deverá ser criada através de decreto pelo Chefe do Poder Executivo, devendo ser criada em até 90 (noventa) dias contados da publicação desta lei.\n"
+      },
+      "art-0017": {
+       "label": "Art.17",
+       "kind": "article",
+       "text": "## CAPÍTULO II DOS GRUPOS OCUPACIONAIS E SEGMENTOS\nArt.17 - Os cargos efetivos que formam o quadro de pessoal do Município de Jequié-Bahia, estão reunidos em Grupos Ocupacionais e divididos em Subgrupos, conforme Anexo I e II, desta Lei.\n"
+      },
+      "art-0018": {
+       "label": "Art. 18",
+       "kind": "article",
+       "text": "Art. 18 - Para efeito desta Lei, ficam estabelecidos os seguintes Grupos Ocupacionais e seus Subgrupos:\nI.\nGrupo Ocupacional 1: Serviços Auxiliares e de Apoio Administrativo-financeiro;\nII.\nGrupo Ocupacional 2: Serviços Técnico, Auxiliares e de Apoio a Serviços Públicos, Obras, Engenharia, Agricultura e Meio Ambiente;\nIII.\nGrupo Ocupacional 3: Serviços Auxiliares e de Apoio a Área Social, Esporte e Cultura;\nIV.\nGrupo Ocupacional 4: Serviços Técnicos, Auxiliares e de Apoio a Área da Saúde;\nPraça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\nV.\nGrupo Ocupacional 5: Serviços do Poder Legislativo;\nVI.\nGrupo Ocupacional 6: Profissionais de Nível Superior.\nParágrafo único. A cada Subgrupo corresponde uma Tabela de Vencimento, conforme Anexo VII.\n"
+      },
+      "art-0019": {
+       "label": "Art.19",
+       "kind": "article",
+       "text": "## CAPÍTULO III DO INGRESSO NA CARREIRA\nArt.19 - A investidura nos cargos regido por esta lei dar-se-á por concurso público de provas ou de provas e títulos, na Classe 1, no nível A, correspondente ao cargo, do grupo ocupacional equivalente.\nParágrafo único - O ingresso na carreira é facultado a todos os brasileiros que preencham os requisitos legais, e será sempre precedido de aprovação em concurso público de provas ou de provas e títulos, de natureza competitiva, classificatória e eliminatória, destinado à afeição do conhecimento e da aptidão dos candidatos, por critérios objetivos previamente estabelecidos em edital, observados os princípios da legalidade, impessoalidade, moralidade, publicidade e da eficiência.\n"
+      },
+      "art-0020": {
+       "label": "Art.20",
+       "kind": "article",
+       "text": "Art.20 - O candidato aprovado em concurso público será nomeado respeitando-se, estritamente, a ordem classificatória, de acordo com as vagas existentes, somente permitido a nomeação do concursado classificado em ordem posterior, havendo desistência escrita do imediatamente anterior, e assim sucessivamente, ou em caso de ser convocado, para assumir o cargo, não apresentar-se na unidade administrativa, nos trinta dias subsequentes à data da convocação.\n"
+      },
+      "art-0021": {
+       "label": "Art.21",
+       "kind": "article",
+       "text": "Art.21 - Observar-se-ão, na realização de concurso público as seguintes normas:\nI.\no concurso público será convocado por edital, expedido pela Administração Municipal, publicado no diário oficial do município e outros espaços onde costumeiramente publicam-se os atos do município de Jequié- Bahia e ainda divulgado em emissoras de rádio e jornais de ampla circulação;\nII.\na comissão organizadora do concurso será indicada pela Secretaria Municipal de Administração com a garantia do acompanhamento e fiscalização pela entidade sindical respectiva, e obedecida à legislação pertinente;\nPraça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\nIII.\né vedada a publicação de novo edital para provimento de qualquer cargo, enquanto vigorar o prazo de validade do concurso anterior para o mesmo cargo, caso haja candidato aprovado e não convocado ou ainda se não forem convocados os candidatos aprovados em reserva de vaga;\nIV.\né vedada a publicação de edital que prevê cargos e vagas inexistentes no quadro de cargos do Município de Jequié;\nV.\no edital indicará o grupo ocupacional, cargo, carga horária semanal e valor do vencimento básico inicial, as atribuições específicas de cada cargo, o prazo de validade do concurso, além de outras informações julgadas necessárias;\nVI.\naos candidatos serão assegurados prazos para recursos nas fases de homologação das inscrições, publicações parciais ou globais, homologação do concurso e nomeação dos candidatos;\nVII.\no Município de Jequié-Bahia reservará 5% do número de vagas para admissão de pessoas com necessidades especiais, salvo as exceções previstas em lei, as quais obrigatoriamente deverão constar no respectivo edital.\n"
+      },
+      "art-0022": {
+       "label": "Art.22",
+       "kind": "article",
+       "text": "## CAPÍTULO IV DA MOVIMENTAÇÃO NA CARREIRA\nArt.22 - A movimentação dos servidores públicos na carreira é condicionada ao exercício das atribuições do cargo público no Município e ao cumprimento do Estágio Probatório.\n"
+      },
+      "art-0023": {
+       "label": "Art.23",
+       "kind": "article",
+       "text": "Art.23 - O Chefe do Poder Executivo Municipal fará publicar decreto, no prazo máximo de 15 (quinze) dias após a promulgação desta lei, criando a Comissão de Avaliação de Desempenho Funcional, assim constituída de 05 (cinco) membros titulares e 05 (cinco) suplentes, sendo 02 (dois) titulares e 02 (dois) suplentes designados pelo Chefe do Poder Executivo Municipal e 03 (três) titulares e 03 (três) suplentes eleitos pelos servidores municipais dentre os estáveis, através do Sindicato dos Servidores Municipais de Jequié e Região- SINSERV, com a atribuição de coordenar os procedimentos relativos à avaliação de desempenho funcional, de acordo com o disposto nesta Lei, à qual caberá:\nI.\nelaborar o seu regimento interno no prazo de 10 (dias), contados da data da nomeação. O regimento interno conterá a sua forma de organização e funcionamento, cabendo ao Chefe do Poder Executivo Municipal apenas a Praça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br publicação no prazo de até 72 (setenta e duas) horas, contados da entrega do documento;\nII.\nutilizar os assentamentos funcionais dos servidores e informações colhidas junto aos órgãos onde estejam lotados;\nIII.\nelaborar o regulamento com os critérios de concessão dos benefícios para licença remunerada de que trata o Capítulo XIII, respeitando os limites de concessão simultâneos para cada secretaria, encaminhar a Secretaria de Administração para análise e a devida homologação.\nParágrafo único - A Comissão de que trata o caput deste artigo iniciará os seus trabalhos imediatamente após o encerramento das atividades da Comissão de Enquadramento.\n"
+      },
+      "art-0024": {
+       "label": "Art.24",
+       "kind": "article",
+       "text": "Art.24 - A movimentação na carreira dar-se-á através de requerimento junto ao serviço de Protocolo Geral do município à Secretaria Municipal de Administração, que encaminhará à Comissão de Avaliação de Desempenho Funcional, com competência para avaliar e emitir parecer.\n"
+      },
+      "art-0025": {
+       "label": "Art.25",
+       "kind": "article",
+       "text": "Art.25 - O requerimento respeitará o seguinte rito:\nI.\ndistribuição do requerimento junto ao protocolo geral, devidamente fundamentado e acompanhado dos documentos comprobatórios, dirigidos a Secretaria Municipal de Administração;\nII.\ndistribuído o requerimento acompanhado dos documentos comprobatórios, o mesmo tornar-se-á em Processo Administrativo;\nIII.\nrecebido o Processo Administrativo, a Secretaria Municipal de Administração encaminhará à Comissão de Avaliação de Desempenho Funcional que deverá avaliar e emitir parecer;\nIV.\napós avaliação, a Comissão enviará a Secretaria de Administração parecer, devidamente fundamentado, com as razões do deferimento ou indeferimento do pedido;\nV.\nem caso de indeferimento, a Secretaria Municipal de Administração enviará o Processo Administrativo ao responsável pelo setor de Recursos Humanos do Município, para que o servidor requerente tome conhecimento de seu parecer final;\nVI.\nsendo o pedido deferido, a ementa da decisão deverá ser publicada, através de decreto, que constará a vantagem e/ou promoção devida;\nVII.\no prazo para o servidor requerer a condição de mudança de classe começa a fluir a partir do enquadramento, sendo que o procedimento de promoção ocorrerá somente ao final do devido interstício;\nPraça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\nVIII.\no prazo para o servidor requerer à Gratificação de Incentivo a Qualificação começa a fluir a partir do enquadramento, não sendo aproveitados todos os cursos anteriores a vigência da presente lei.\n"
+      },
+      "art-0026": {
+       "label": "Art.26",
+       "kind": "article",
+       "text": "Art.26 - O Departamento de Recursos Humanos tomará as providências cabíveis quanto às alterações dos assentamentos funcionais de cada servidor, com base na aplicação da presente Lei.\n"
+      },
+      "art-0027": {
+       "label": "Art.27",
+       "kind": "article",
+       "text": "Art.27 - Os servidores efetivos que comporão a Comissão de Avaliação de Desempenho Funcional não terão prejuízos da sua remuneração e direitos podendo sofrer deslocamento temporário do local de trabalho para atuar nesta Comissão.\n"
+      },
+      "art-0028": {
+       "label": "Art.28",
+       "kind": "article",
+       "text": "Art.28 - Os membros que comporão a Comissão de Avaliação de Desempenho Funcional terão mandato de 36 (trinta e seis) meses, podendo ocorrer a recondução integral ou parcial dos seus membros.\nParágrafo único. Os membros da comissão, indicados pelos servidores, só serão reconduzidos, após a anuência do Sindicato dos Servidores Municipais de Jequié e Região - SINSERV.\n"
+      },
+      "art-0029": {
+       "label": "Art. 29",
+       "kind": "article",
+       "text": "## CAPÍTULO V DO PROVIMENTO DOS CARGOS\nArt. 29 - Os cargos dispõem-se em grupos ocupacionais, organizados conforme as suas especialidades e similitude, em classes verticais e em níveis horizontais através do encadeamento de referências.\n§ 1º - Os cargos, classes e níveis dos grupos ocupacionais integrarão o Plano Municipal de Cargos, Carreira e Remuneração.\n§2º- Os cargos efetivos cuja nomenclatura não corresponda mais a estrutura administrativa municipal ou que estejam em desuso no âmbito administrativo serão extintos em razão de vacância.\n§ 3º - Aos atuais servidores efetivos ocupantes dos cargos a que se refere o parágrafo anterior deste artigo, serão assegurados todos os direitos e vantagens já adquiridas e que por ventura venham posteriormente a fazer jus, além de ser assegurado o direito ao enquadramento em cargo correspondente as suas funções.\n"
+      },
+      "art-0030": {
+       "label": "Art. 30",
+       "kind": "article",
+       "text": "Art. 30 - O provimento de cargos pode ser em caráter efetivo ou em comissão:\nI. cargos de provimento efetivo: providos mediante concurso público de Praça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br provas e/ou provas e títulos, compreendendo uma ou mais etapas, conforme deﬁnido em Edital;\nII. cargos em comissão: providos mediante nomeação, com perﬁl profissional e qualiﬁcação para o cargo.\nParágrafo único - O provimento de cargo público dar-se-á por Ato do Chefe do Poder Executivo e do Poder Legislativo, na sua ausência, pelo seu representante legal ou do dirigente máximo de Autarquia e Fundação, conforme o caso.\n"
+      },
+      "art-0031": {
+       "label": "Art.31",
+       "kind": "article",
+       "text": "Art.31. São formas de provimento dos cargos:\nI. Nomeação: dar-se-á através de ato administrativo denominado provimento para o preenchimento de cargo público;\nII. Promoção: consiste na passagem do servidor de uma classe para outra superior, mediante conclusão de grau de escolaridade, cursos profissionalizantes, conclusão do ensino médio, graduação, pós‐graduação lato sensu e stricto sensu, Mestrado e Doutorado;\nIII.\nReadaptação: é a investidura do servidor em cargo de atribuições e responsabilidades compatíveis com a limitação que tenha sofrido em sua capacidade física ou mental, verificada em inspeção médica;\nIV.\nReversão: é o reingresso no serviço público do funcionário aposentado, quando insubsiste os motivos de aposentadoria;\nV.\nReintegração: é a reinvestidura do servidor estável no cargo anteriormente ocupado, ou no cargo resultante de sua transformação, quando invalidada a sua demissão por decisão administrativa ou judicial, com o ressarcimento de todas as vantagens;\nVI.\nRecondução: é o retorno do servidor estável ao cargo anteriormente ocupado e decorrerá de:\na) inabilitação em estágio probatório relativo a outro cargo;\nb) reintegração do anterior ocupante.\nVII - Aproveitamento: É o reingresso no serviço público do funcionário em disponibilidade, far-se-á mediante aproveitamento obrigatório em cargo de atribuições e vencimentos compatíveis com o anteriormente ocupado.\n"
+      },
+      "art-0032": {
+       "label": "Art.32",
+       "kind": "article",
+       "text": "Art.32 - O quadro dos cargos permanentes, integrantes desta lei, encontra-se registrado no Anexo I.\nPraça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\n"
+      },
+      "art-0033": {
+       "label": "Art.33",
+       "kind": "article",
+       "text": "Art.33 - O quadro dos cargos em comissão, integrantes desta lei, encontra-se registrado no Anexo III.\n"
+      },
+      "art-0034": {
+       "label": "Art.34",
+       "kind": "article",
+       "text": "## CAPÍTULO VI DOS CARGOS PÚBLICOS\n## Seção I Dos Cargos Efetivos\nArt.34 - Os cargos efetivos podem ser vacantes, extintos ou criados de acordo com as necessidades e conveniências da Administração Municipal.\n§1º -A criação de cargos públicos será de competência do Chefe do Executivo Municipal, mediante aprovação do Poder Legislativo, através de projeto de lei com a motivação necessária obedecendo à legislação vigente.\n§ 2º - Ficam convalidados todos os cargos públicos investidos e decorrentes de editais, mesmo não sendo originários de normas específicas, até a promulgação desta lei.\n§3º - A partir desta lei fica vedada qualquer forma de convalidação de atos administrativos visando à criação e extinção de cargo que não seja por lei municipal.\n§4º - O serviço público municipal considerado próprio só pode ser realizado por servidores efetivos, estáveis ou por regime especial de direito administrativo e por terceirizados os serviços impróprios do município.\n"
+      },
+      "art-0035": {
+       "label": "Art.35",
+       "kind": "article",
+       "text": "Art.35 - Ficam enquadrados no cargo de Técnico de Enfermagem, ao final do prazo especial de 24(vinte e quatro) meses, a contar da data de 01 de março de 2017, os servidores ocupantes do cargo de Auxiliar de Enfermagem, desde que preencham as seguintes condições:\nI - comprovem a conclusão do Curso de Técnico em Enfermagem, realizados por órgãos públicos das três esferas de governo ou órgãos privados reconhecidos pelo Ministério da Educação (MEC), em data anterior a publicação desta Lei.\nII - comprovem o Registro no COREN - Conselho Regional de Enfermagem.\n§ 1º - O servidor que não preencher tais requisitos permanecerá no cargo de Auxiliar de Enfermagem e terá o prazo de até o final do primeiro interstício de 36 (trinta e seis) meses, para concluir o curso Técnico de Enfermagem, e se assim não o fizer continuará a ocupar o cargo de Auxiliar de Enfermagem, que integrará o Quadro Suplementar em extinção com a mesma função que ora vem desempenhando, até a sua aposentadoria.\nPraça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\n§ 2º - O enquadramento a que se refere o caput do presente artigo não comprometerá a progressão funcional do servidor, caso o mesmo possua direito ao enquadramento no cargo técnico no mesmo prazo da sua progressão funcional, que poderá ocorrer concomitantemente.\n§ 3º - Cabe ao servidor o ônus de protocolar junto a administração municipal a documentação comprobatória da conclusão do curso Técnico, com aproveitamento, para que ocorra o enquadramento devido.\n"
+      },
+      "art-0036": {
+       "label": "Art.36",
+       "kind": "article",
+       "text": "Art.36 - De acordo com a Resolução nº 485/2008 do Conselho Federal de Farmácia, ficam enquadrados no cargo de Técnico de Laboratório em Análises Clínicas, ao final do prazo especial de 24(vinte e quatro) meses, a contar da data de 01 de março de 2017, os servidores ocupantes do cargo de Auxiliar de Laboratório, desde que preencham as seguintes condições:\nI - comprovem a conclusão do Curso de Técnico de Laboratório em Análises Clínicas, realizados por órgãos públicos das três esferas de governo ou órgãos privados reconhecidos pelo Ministério da Educação (MEC), em data anterior a publicação desta Lei.\nII - comprovem o Registro no CRF - Conselho Regional de Farmácia.\n§ 1º - O servidor que não preencher tais requisitos permanecerá no cargo de Auxiliar de Laboratório e terá o prazo de até o final do primeiro interstício de 36 (trinta e seis) meses, para concluir o curso Técnico de Laboratório em Análises Clínicas, e se assim não o fizer continuar a ocupar o cargo de Auxiliar de Laboratório, que integrará o Quadro Suplementar em extinção com a mesma função que ora vem desempenhando, até a sua aposentadoria.\n§ 2º - O enquadramento a que se refere o caput do presente artigo não comprometerá a progressão funcional do servidor, caso o mesmo possua direito ao enquadramento no cargo de Técnico em Laboratório em Análises Clínicas, no mesmo prazo da sua progressão funcional, que poderá ocorrer concomitantemente.\n§ 3º - Cabe ao servidor o ônus de protocolar junto à administração municipal a documentação comprobatória da conclusão do curso Técnico, com aproveitamento, para que ocorra o enquadramento devido.\n"
+      },
+      "art-0037": {
+       "label": "Art.37",
+       "kind": "article",
+       "text": "Art.37 - Ficam enquadrados no cargo de Técnico em Saúde Bucal, ao final do prazo especial de 24(vinte e quatro) meses, a contar da data de 01 de março de 2017, os servidores ocupantes do cargo de Auxiliar em Saúde Bucal desde que preencham as seguintes condições:\nPraça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\nI - comprovem a conclusão do Curso de Técnico em Saúde Bucal realizado por órgãos públicos das três esferas de governo, ou órgãos privados reconhecidos pelo Ministério da Educação (MEC), em data anterior a publicação desta Lei.\nII - comprovem o Registro no CRO - Conselho Regional de Odontologia.\n§ 1º - O servidor que não preencher tais requisitos permanecerá no cargo de Auxiliar em Saúde Bucal e terá o prazo de até o final do primeiro interstício de 36 (trinta e seis) meses, para concluir o curso Técnico em Saúde Bucal, e se assim não o fizer continuará a ocupar o cargo de Auxiliar em Saúde Bucal, que integrará o Quadro Suplementar em extinção com a mesma função que ora vem desempenhando, até a sua aposentadoria.\n§ 2º - O enquadramento a que se refere o caput do presente artigo não comprometerá a progressão funcional do servidor, caso o mesmo possua direito ao enquadramento no cargo técnico no mesmo prazo da sua progressão funcional, que poderá ocorrer concomitantemente.\n§3º - Cabe ao servidor o ônus de protocolar junto à administração municipal a documentação comprobatória da conclusão do curso Técnico, com aproveitamento, para que ocorra o enquadramento devido.\n"
+      },
+      "art-0038": {
+       "label": "Art.38",
+       "kind": "article",
+       "text": "Art.38 - Ficam enquadrados no cargo de Técnico em Edificações, ao final do prazo especial de 24(vinte e quatro) meses, a contar da data de 01 de março de 2017, os servidores ocupantes do cargo de Pedreiro, Mestre de Obras e Encarregado de Serviços Gerais, desde que preencham as seguintes condições:\nI - comprovem a conclusão do Curso de Técnico em Edificações, realizado por órgãos públicos das três esferas de governo ou órgãos privados reconhecidos pelo Ministério da Educação (MEC), em data anterior a publicação desta Lei;\nII - comprovem o Registro no CREA - Conselho Regional de Engenharia e Agronomia.\n§ 1º - O servidor que não preencher tais requisitos permanecerá no cargo de origem e terá o prazo de até o final do primeiro interstício de 36 (trinta e seis) meses, para concluir o curso Técnico em Edificações, e se assim não o fizer continuará a ocupar o cargo de origem, até a sua aposentadoria.\n§ 2º - O enquadramento a que se refere o caput do presente artigo não comprometerá a progressão funcional do servidor, caso o mesmo possua direito ao enquadramento no cargo técnico no mesmo prazo da sua progressão funcional, que poderá ocorrer concomitantemente.\nPraça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\n§ 3º - Cabe ao servidor o ônus de protocolar junto a administração municipal a documentação comprobatória da conclusão do curso Técnico, com aproveitamento, para que ocorra o enquadramento devido.\n"
+      },
+      "art-0039": {
+       "label": "Art.39",
+       "kind": "article",
+       "text": "Art.39 - Aos servidores que atualmente já ocupam o cargo e a função de Pedreiro, será garantido desde a aprovação da presente Lei, o enquadramento no cargo de Pedreiro na tabela M1.\nParágrafo único. Para ingresso na carreira de Pedreiro, será exigido o ensino médio incompleto.\n"
+      },
+      "art-0040": {
+       "label": "Art.40",
+       "kind": "article",
+       "text": "Art.40 Aos servidores que exercerem funções diferenciadas em relação ao seu cargo de origem será assegurado o direito a indenização pelo período em que ocupar funções distintas do seu cargo de origem.\n"
+      },
+      "art-0041": {
+       "label": "Art.41",
+       "kind": "article",
+       "text": "Art.41 - Os grupos ocupacionais, a denominação do cargo, o número de vagas de cada cargo público e a carga horária semanal são os constantes do Quadro de Cargos Públicos - Anexo V desta lei.\n"
+      },
+      "art-0042": {
+       "label": "Art.42",
+       "kind": "article",
+       "text": "## Seção II Dos Cargos Em Comissão e Das Funções Gratificadas\nArt.42 - Os cargos de provimento em comissão da Administração Direta, Autarquias e Fundações Públicas, constantes no Anexo III, têm denominação própria, atribuições e responsabilidades específicas e vencimento correspondente pago pelos cofres do Município, conforme Anexo IV.\n§ 1º - Os cargos a que se refere o caput deste artigo destinam-se a atender cargos de chefia, direção e assessoramento de livre nomeação e exoneração do Chefe do Executivo Municipal e serão ocupados por pessoas que possuam experiência e habilitação profissional exigida para o cargo.\n§ 2º - Os cargos em comissão serão providos de acordo com as necessidades e conveniências da Administração Municipal.\n§ 3º - Fica o Poder Executivo autorizado a conceder 20% (vinte por cento) do valor do vencimento básico para os membros integrantes da Comissão de Licitação desde que sejam servidores efetivos, enquanto ocuparem os cargos do colegiado.\n"
+      },
+      "art-0043": {
+       "label": "Art. 43",
+       "kind": "article",
+       "text": "Art. 43 - Fica reservado o percentual de, no mínimo, 10% (dez por cento) dos Cargos em Comissão, de livre nomeação e exoneração, do quadro de pessoal do Município de Jequié, a serem ocupados, exclusivamente, por servidores efetivos municipais com experiência e habilitação profissional exigida para o cargo.\nPraça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\nParágrafo único - Ficam excluídos os cargos considerados Agentes Políticos.\n"
+      },
+      "art-0044": {
+       "label": "Art.44",
+       "kind": "article",
+       "text": "Art.44 - O servidor investido em cargo de provimento permanente terá direito a perceber, pelo exercício do cargo de provimento temporário, por substituição de chefia, direção, coordenação e assessoramento, a gratificação de função de confiança, equivalente a 50% (cinquenta por cento) do valor correspondente ao símbolo respectivo ou optar pelo valor integral do símbolo, que neste caso, será pago como remuneração enquanto durar a investidura ou ainda pela diferença entre este e a retribuição do seu cargo efetivo.\nParágrafo único - A substituição só poderá ocorrer mediante portaria, cabendo ao município indenizar ao servidor pelo tempo que venha a exercer substituição de chefia, direção, coordenação e assessoramento por determinação verbal.\n"
+      },
+      "art-0045": {
+       "label": "Art.45",
+       "kind": "article",
+       "text": "Art.45 - Gratificação de Função de confiança é o pagamento complementar ao servidor do quadro de pessoal, quando indicado, por ato do Chefe do Executivo Municipal, para responder por funções de diretor, chefe ou assessor.\nParágrafo único - O quadro de funções gratificadas é parte integrante desta lei, conforme Anexo III.\n"
+      },
+      "art-0046": {
+       "label": "Art. 46",
+       "kind": "article",
+       "text": "Art. 46 - Fica transformada em Vantagem Pessoal Nominalmente Identificada - VPNI, a incorporação da retribuição pelo exercício de função de direção, chefia e assessoramento, para os cargos de provimento em comissão ou função de confiança, se recebidos num período de 10 (dez) anos consecutivos ou não, salvo quando o cargo for ocupado por pessoa que não integre o quadro de servidores efetivos.\n"
+      },
+      "art-0047": {
+       "label": "Art.47",
+       "kind": "article",
+       "text": "## Seção III Dos Cargos em Extinção\nArt.47 - Os cargos a serem extintos por vacância e em processo de extinção estão especificados no Anexo VI desta Lei.\n§1º - Fica assegurado ao servidor em efetivo exercício, ocupante dos cargos em extinção, percepção da remuneração mínima composta do vencimento, conforme Tabela de Vencimentos - Anexo VII.\n§ 2º - Ficam estendidos aos ocupantes dos cargos em extinção de que trata o caput deste artigo, quando preenchidos os requisitos legais, as gratificações e vantagens pecuniárias previstas em Lei.\n"
+      },
+      "art-0048": {
+       "label": "Art.48",
+       "kind": "article",
+       "text": "## Seção IV Da Nomenclatura de Cargos Praça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\nArt.48 - Os cargos contemplados por esta Lei encontram‐se no Anexo I.\n"
+      },
+      "art-0049": {
+       "label": "Art.49",
+       "kind": "article",
+       "text": "## CAPÍTULO VII DO ENQUADRAMENTO\nArt.49 - O enquadramento é o processo realizado como consequência de um estudo funcional relativo a cada servidor, com a finalidade de situá-lo no sistema de carreira.\n§ 1º - Os servidores municipais de Jequié, titulares de cargos de provimento efetivo, serão enquadrados conforme Anexo VIII desta Lei, tomando‐se por base, obrigatória e cumulativamente, as atribuições da mesma natureza, mesmo grau de responsabilidade, complexidade, escolaridade do cargo e tempo de serviço.\n§ 2º - Aos servidores de cargos em processo de extinção será assegurada a permanência no referido cargo até a sua aposentadoria.\n§ 3º - Aos servidores ocupantes dos cargos a serem extintos, quando vagarem, e que não preencher os requisitos necessários para o enquadramento no novo cargo será preservado os direitos e vantagens já adquiridos.\n"
+      },
+      "art-0050": {
+       "label": "Art.50",
+       "kind": "article",
+       "text": "Art.50 - Para o enquadramento serão considerados os seguintes fatores:\nI - nomenclatura e atribuições do cargo público que ocupa;\nII - faixa de vencimento do cargo;\nIII - grau de escolaridade exigido;\nIV - tempo de serviço no Município de Jequié-Bahia.\n"
+      },
+      "art-0051": {
+       "label": "Art. 51",
+       "kind": "article",
+       "text": "Art. 51 - O Chefe do Poder Executivo Municipal fará publicar decreto, no prazo máximo de 15 (quinze) dias após a promulgação desta lei, criando a Comissão de Enquadramento, constituída de 05 (cinco) membros, sendo 02 (dois) designados pelo Chefe do Poder Executivo Municipal (podendo ser servidor efetivo ou não) e 03 (três) eleitos pelos servidores municipais dentre os estáveis, através do Sindicato dos Servidores Municipais de Jequié e Região - SINSERV, com a atribuição de coordenar os procedimentos relativos à avaliação de enquadramento, de acordo com o disposto nesta Lei, à qual caberá:\nI - elaborar o seu regimento interno no prazo de 15 (quinze) dias, contados da data da nomeação, que conterá a sua forma de organização e funcionamento, cabendo o Chefe do Executivo Municipal apenas a sua publicação, no prazo de 72 (setenta e duas) horas, contados da entrega do documento;\nPraça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\nII - catalogar e organizar toda a documentação do quadro de servidores públicos beneficiados pelo enquadramento;\nIII - elaborar os atos coletivos de enquadramento e encaminhá-los ao Chefe do Executivo Municipal;\nIV - elaborar o novo quadro de servidores públicos já devidamente enquadrados, nas suas respectivas classes, níveis e referências, no prazo máximo de 60 (sessenta) dias, para homologação e publicação em Diário Oficial;\nV - encaminhar o novo quadro de servidores públicos para a Secretaria de Administração para ser homologado pelo Chefe do Poder Executivo, por meio de Decreto, no prazo máximo de 15 (quinze) dias após o recebimento.\n§ 1º - Para cumprir o disposto neste artigo a comissão utilizará os assentamentos funcionais dos servidores e informações colhidas junto aos órgãos onde estejam lotados.\n§ 2º - A Comissão de que trata o caput deste artigo deverá ser criada por ato do Chefe do Executivo no prazo máximo de 15(quinze) dias após promulgação desta Lei.\n"
+      },
+      "art-0052": {
+       "label": "Art.52",
+       "kind": "article",
+       "text": "Art.52 - O Chefe do Executivo fará publicar as listas nominais do novo enquadramento dos servidores efetivos, elaborada pela Comissão de Enquadramento.\n"
+      },
+      "art-0053": {
+       "label": "Art.53",
+       "kind": "article",
+       "text": "Art.53 - O servidor público que se sinta prejudicado no enquadramento poderá, no prazo de 30 (trinta) dias contados da data da publicação das listas nominais, requerer revisão de enquadramento, devidamente fundamentada junto ao Protocolo Geral do município.\n§ 1º - O requerimento deverá ser dirigido a Secretaria Municipal de Administração, que deverá encaminhar para a Comissão de Enquadramento, com competência para analisar o pedido, a qual deverá emitir parecer no prazo máximo de até 30 (trinta) dias, contados da data de recebimento.\n§ 2º - O parecer da Comissão será enviado para a Secretaria de Administração que enviará imediatamente para o Chefe do Executivo.\n§ 3º - O Chefe do Executivo, com base no parecer da Comissão de Enquadramento, proferirá decisão, no prazo máximo de até 10 (dez) dias, a contar do recebimento do parecer pela Secretaria Municipal de Administração, dando ciência ao servidor.\nPraça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\n§ 4º - Em caso de indeferimento, a Secretaria Municipal de Administração enviará o Processo Administrativo ao responsável pelo setor de Recursos Humanos do Município de Jequié, para que este tome conhecimento dos motivos.\n§ 5º - Sendo o pedido deferido, a ementa da decisão deverá ser publicada, através de decreto, que constará o devido enquadramento, sendo os efeitos retroativos à data de publicação das listas nominais de enquadramento.\n"
+      },
+      "art-0054": {
+       "label": "Art.54",
+       "kind": "article",
+       "text": "Art.54 - Do ato de enquadramento constará obrigatoriamente o nome do servidor, o cargo, o grupo ocupacional, o subgrupo, a referência do vencimento e o respectivo valor.\n§1º- N O enquadramento dos atuais servidores é parte integrante desta lei, conforme Anexo IV.\n§2º - NOs servidores que se encontram no gozo de licença sem vencimento serão reenquadrados quando da reassunção do cargo, respeitando-se o tempo de efetivo exercício.\n§3º - O Departamento de Recursos Humanos tomará as providências cabíveis quanto às alterações dos assentamentos funcionais de cada servidor.\n"
+      },
+      "art-0055": {
+       "label": "Art.55",
+       "kind": "article",
+       "text": "Art.55 - Os servidores efetivos que comporão a Comissão de Enquadramento não terão prejuízos da sua remuneração e direitos podendo sofrer deslocamento temporário do local de trabalho para atuar nesta Comissão.\n"
+      },
+      "art-0056": {
+       "label": "Art.56",
+       "kind": "article",
+       "text": "Art.56 - A Comissão de Enquadramento se dissolverá após a conclusão dos trabalhos.\nParágrafo único - No caso da apresentação de requerimentos posterior a dissolução da Comissão de que trata caput deste artigo, caberá a Comissão Permanente de Avaliação de Desempenho analisar e emitir parecer.\n"
+      },
+      "art-0057": {
+       "label": "Art.57",
+       "kind": "article",
+       "text": "## CAPÍTULO VIII DA JORNADA DE TRABALHO\nArt.57 - A jornada de trabalho dos servidores será 20 (vinte), 30 (trinta) ou 40 (quarenta) horas semanais, conforme Anexo V.\n§ 1º - A jornada de trabalho de 20 (vinte) horas se destina aos profissionais de nível superior.\n§2º - A jornada de trabalho de 30 (trinta) horas se destina aos profissionais de nível fundamental, médio e técnico.\nPraça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\n§ 3º - Os Técnicos em Radiologia obedecerão à jornada de trabalho específica, conforme legislação própria, assim como os demais cargos que possuírem jornada de trabalho especifica e regulamentada por Lei Federal.\n§ 4º - Em caso de extensão de Jornada de Trabalho, o município deverá oferecer ao servidor a retribuição pecuniária compatível com a extensão da jornada.\n§ 5º - A extensão da Jornada de Trabalho do Servidor será precedida de convocação do mesmo, através de ato motivado aonde conste a justificativa e o interesse público da convocação, bem como a vantagem pecuniária que será acrescida aos seus vencimentos.\n§ 6º - Os servidores do nível superior que cumprirão jornada de trabalho de 40 (quarenta) horas semanais terão acrescido aos seus vencimentos 100% (cem por cento) da tabela de vencimentos, subgrupo S.\n§ 7º - Os servidores de nível fundamental, médio e técnico/fiscalização, que atuarem na Vigilância Sanitária do Município de Jequié, na Fiscalização de Obras do Município, Auxiliar de Regulação e na Estratégia de Saúde da Família, cumprirão jornada de trabalho de 40 (quarenta) horas semanais e terão acrescido aos seus vencimentos 50% (cinquenta por cento) da tabela de vencimentos, a título de extensão de jornada de trabalho. Cessando a necessidade de extensão da jornada de trabalho, o referido percentual deixará de ser pago.\n§ 8º - O pagamento da referida gratificação exclui o pagamento da hora extra para a complementação da carga horária de 40 (quarenta) horas semanais.\n§ 9º - A Jornada de Trabalho Superior a 40 horas semanais, serão remuneradas através de horas extras.\n"
+      },
+      "art-0058": {
+       "label": "Art.58",
+       "kind": "article",
+       "text": "Art.58 - Os servidores poderão trabalhar em regime especial de trabalho (plantão) diurno e/ou noturno, em atendimento à natureza e necessidade do serviço, desde que respeitada à jornada mensal do cargo.\n"
+      },
+      "art-0059": {
+       "label": "Art.59",
+       "kind": "article",
+       "text": "## CAPÍTULO IX DOS DIREITOS, VANTAGENS E BENEFÍCIOS\n## Seção I Do Vencimento e da Remuneração\nArt.59 - O vencimento do cargo será acrescido das vantagens de caráter individual, sendo irredutível, ressalvadas as relativas à natureza ou ao local de trabalho.\nPraça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\n"
+      },
+      "art-0060": {
+       "label": "Art.60",
+       "kind": "article",
+       "text": "Art.60 - Nenhum servidor poderá perceber, mensalmente, a titulo de remuneração, importância superior ao subsidio do Chefe do Executivo Municipal.\n"
+      },
+      "art-0061": {
+       "label": "Art.61",
+       "kind": "article",
+       "text": "Art.61 - Nenhum servidor receberá a titulo de vencimento importância inferior ao salário mínimo.\n"
+      },
+      "art-0062": {
+       "label": "Art.62",
+       "kind": "article",
+       "text": "Art.62 - O servidor perderá:\nI - a remuneração dos dias em que faltar o serviço, salvo as devidamente justificadas e comprovadas;\nII - a parcela da remuneração diária, proporcional aos atrasos, ausências e saídas antecipadas, iguais ou superiores a 60 (sessenta) minutos.\n"
+      },
+      "art-0063": {
+       "label": "Art.63",
+       "kind": "article",
+       "text": "Art.63 - Salvo por imposição legal ou por mandado judicial ou autorização do servidor, nenhum desconto incidirá sobre a remuneração ou proventos.\n"
+      },
+      "art-0064": {
+       "label": "Art.64",
+       "kind": "article",
+       "text": "Art.64 - O vencimento, a remuneração e os proventos não serão objeto de arresto, sequestro ou penhora, exceto no caso de verba alimentar, resultante de ordem judicial.\n"
+      },
+      "art-0065": {
+       "label": "Art.65",
+       "kind": "article",
+       "text": "Art.65 - A partir de 1º de março de cada ano a remuneração dos servidores públicos municipais será fixada, tendo como parâmetro o vencimento base, conforme especificado no Anexo VII desta Lei.\n"
+      },
+      "art-0066": {
+       "label": "Art.66",
+       "kind": "article",
+       "text": "Art.66 - A Remuneração dos servidores públicos do Município de Jequié-Bahia somente poderá ser fixado ou alterado por Lei, observado ato privativo do Chefe do Poder Executivo Municipal.\n§ 1º - A remuneração dos cargos públicos e as vantagens permanentes são irredutíveis, ressalvado o disposto na Constituição Federal.\n§ 2º - A isonomia de vencimentos será assegurada pela remuneração uniforme do trabalho prestado por servidores do mesmo cargo e função, salvo as isonomias decorrentes de ordem judicial.\n"
+      },
+      "art-0067": {
+       "label": "Art.67",
+       "kind": "article",
+       "text": "Art.67 - A fixação dos vencimentos dos grupos ocupacionais, seus subgrupos e demais componentes do sistema de remuneração dos servidores públicos do Município de Jequié-Bahia observará:\nI - a natureza, o grau de responsabilidade e a complexidade dos cargos públicos que compõem o seu quadro de pessoal;\nII - o tempo de serviço;\nIII - os requisitos de escolaridade;\nPraça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\nIV - as peculiaridades dos cargos públicos.\n"
+      },
+      "art-0068": {
+       "label": "Art.68",
+       "kind": "article",
+       "text": "Art.68 - Cada tabela de vencimento é composta por 15 (quinze) classes remuneratórias, dividida em 04 (quatro) níveis, sendo uma tabela para cada subgrupo.\n§ 1º - Os cargos públicos de provimento efetivo do quadro de pessoal do Município de Jequié estão divididos por subgrupos, conforme o Anexo II desta Lei, totalizando em 11 (onze) subgrupos, sendo 03 (três) referentes ao ensino fundamental, 03 (três) ao ensino médio, 01 (um) ensino técnico e fiscalização, 01 (um) ao ensino superior e 03 (três) aos servidores do Poder Legislativo.\n§ 2º - A classe \"1\" do nível \"A\" representa o piso inicial de cada tabela de vencimento referente ao subgrupo, sendo nesta referência salarial que o servidor cumprirá o estágio probatório.\n§ 3º - O servidor mudará de classe a cada 02 (dois) anos, sendo a diferença salarial entre uma classe e outra imediatamente superior de 2% (dois por cento).\n"
+      },
+      "art-0069": {
+       "label": "Art.69",
+       "kind": "article",
+       "text": "Art.69 - Os cargos públicos serão divididos em subgrupos considerando a escolaridade, as atribuições e responsabilidades desempenhadas pelo servidor e o vencimento básico:\nI - Subgrupos F1, F2 e F3: correspondem aos cargos dos servidores de ensino fundamental;\nII - Subgrupos M1, M2 e M3: correspondem aos cargos dos servidores de ensino médio;\nIII - Subgrupo TF: corresponde aos cargos dos servidores de ensino médio, com curso técnico ou que atuam na fiscalização;\nIV - Subgrupo S: corresponde aos cargos dos servidores de ensino superior;\nV - Subgrupo LF: corresponde aos cargos dos servidores do Poder Legislativo Municipal, de ensino fundamental;\nVI - Subgrupo LM: corresponde aos cargos dos servidores do Poder Legislativo Municipal, de ensino médio;\nVII - Subgrupo LS: corresponde aos cargos dos servidores do Poder Legislativo Municipal, de ensino superior.\n"
+      },
+      "art-0070": {
+       "label": "Art.70",
+       "kind": "article",
+       "text": "Art.70 - A diferença percentual entre as referências iniciais de cada subgrupo é a seguinte:\nI - da referência 1A do Subgrupo F1 para a referência 1A do Subgrupo F2 é de 5%;\nPraça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\nII - da referência 1A do Subgrupo F2 para a referência 1A do Subgrupo F3 é de 5%;\nIII - da referência 1A do Subgrupo F3 para a referência 1A do Subgrupo M1 é de 10%;\nIV - da referência 1A do Subgrupo M1 para a referência 1A do Subgrupo M2 é de 10%;\nV da referência 1A do Subgrupo M2 para a referência 1A do Subgrupo M3 é 10%;\nVI - da referência 1A do Subgrupo M3 para a referência 1A do Subgrupo TF é de 10%;\nVII - da referência 1A do Subgrupo TF para a referência 1A do Subgrupo S é de 33%;\nVIII - da referência 1A do Subgrupo TF para a referência 1A do Subgrupo LF é de 12%;\nIX- da referência 1A do Subgrupo LF para a referência 1A do Subgrupo LM é de 46%;\nX - da referência 1A do Subgrupo LM para a referência 1A do Subgrupo LS é de 46%.\n"
+      },
+      "art-0071": {
+       "label": "Art.71",
+       "kind": "article",
+       "text": "Art.71 - A revisão geral dos vencimentos estabelecidos para os cargos de provimento efetivo deverá ser efetuada anualmente, por lei específica, sempre na mesma data e sem distinção de índices, conforme disposto no Art. 37, inciso X da Constituição Federal. Respeitando o seu escalonamento e respectivos distanciamentos percentuais entre as classes, níveis e as referencias iniciais de cada subgrupo. Observando o que dispõem os Art.63, 67 e 68.\n"
+      },
+      "art-0072": {
+       "label": "Art.72",
+       "kind": "article",
+       "text": "## Seção II Das Vantagens\nArt.72 - O servidor poderá receber, além do vencimento, as seguintes gratificações e vantagens pecuniárias, permanentes ou temporárias:\nI - Adicional por tempo de serviço: o servidor com mais de cinco anos de efetivo exercício no serviço público terá direito por anuênio, contínuo ou não, a percepção de adicional calculado a razão de 1% (um por cento) sobre o vencimento básico do cargo de que seja ocupante, para cada ano de efetivo exercício, respeitando o limite máximo de 35% (trinta e cinco por cento);\nII - Adicional de férias: adicional pago ao servidor, por ocasião das férias, correspondente a 1/3 (um terço) da remuneração do período de férias. Se o servidor exercer função de direção, chefia ou assessoramento, ou ocupar cargo em comissão, a respectiva vantagem será considerada no cálculo do adicional;\nPraça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\nIII - Adicional de Insalubridade: é um direito concedido aos servidores que são expostos a agentes nocivos à saúde e será pago em percentual de 10% (dez por cento) a 40% (quarenta por cento), após laudo pericial;\nIV - Adicional de Periculosidade: é um direito concedido ao servidor exposto às atividades perigosas, na forma da regulamentação aprovada pelo Ministério do Trabalho e Emprego;\nV - Adicional de Risco: visa compensar a possibilidade de dano à integridade física ou iminente perigo à vida que está submetido o servido; em razão do desempenho de suas atribuições, sendo concedida aos servidores efetivos no percentual de 10% (dez) a 40% (quarenta por cento), do vencimento básico, conforme lei regulamentar;\nVI - Adicional Noturno: adicional devido aos servidores pela prestação de serviço no horário compreendido entre 22 (vinte e duas) horas de um dia e 5 (cinco) horas do dia seguinte, no percentual de 25% (vinte e cinco por cento) sobre o valor da hora diurna;\nVII - Abono Permanência: é concedido ao servidor ativo que tenha completado as exigências estabelecidas para aposentadoria voluntária, e que opte por permanecer em atividade, fará jus a um abono de permanência equivalente ao valor da sua contribuição previdenciária até completar as exigências para aposentadoria compulsória;\nVIII - Ajuda de Custo: indenização paga com vistas a compensar despesas de instalação em nova sede do servidor removido de ofício ou relotado com mudança de domicílio, ou por deslocamento a serviço ou por motivo de estudo de interesse da administração municipal, no país ou exterior, conforme Lei regulamentar que deverá ser criada em até 180 dias da vigência da presente Lei;\nIX - 13º salário: o décimo terceiro salário é um direito garantido pelo art.7º da Constituição Federal de 1988, consiste no pagamento de um salário extra ao trabalhador no final de cada ano;\nX - Estabilidade Econômica: é o direito que o servidor tem de continuar a perceber o valor do seu cargo temporário (cargo em comissão), se exercido por mais de dez anos, contínuos ou não.\nXI - Equiparação de Função: é o direito que o servidor tem em receber a diferença salarial quando exercer uma determinada função, mas com atribuições de um cargo superior. A equiparação de função será paga quando ocorrer Praça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br identidade de função, não se confundindo função com cargo, já que há servidores com o mesmo cargo e funções diferentes.\nXII - Gratificação de Função de confiança: é o direito que o servidor tem pelo exercício do cargo de provimento temporário, por substituição de chefia, direção, coordenação e assessoramento, conforme o art. 44 da presente Lei;\nXIII - Gratificação CET: retribuição paga aos servidores ativos, ocupantes de cargos de provimento efetivo, de funções de confiança ou de cargos de provimento temporário. O objetivo é compensar trabalho extraordinário, não eventual, prestado antes ou depois do horário normal; remunerar o exercício de atribuições que exijam habilitação específica ou demorados estudos e criteriosos trabalhos técnicos e fixar o servidor em determinadas regiões, concedida no limite máximo de até 70% (setenta por cento), incidente sobre o salário base do cargo ou função ocupado pelo servidor, vedado o recebimento concomitante com o pagamento de hora extra;\nXIV - Gratificação Guarda: conforme Lei regulamentar;\nXV - Gratificação Guarda Especial: conforme Lei regulamentar;\nXVI - Gratificação Guarda Especialista: conforme Lei regulamentar;\nXVII - Gratificação Sub. Inspetor: conforme Lei regulamentar;\nXVIII - Gratificação pelas Condições, Especificidades e Complexidade do Cargo - GCECC: destina-se aos servidores que em razão da natureza, do grau de responsabilidade e da complexidade das funções inerentes ao cargo, cujo percentual será fixo na ordem de 50% (cinquenta por cento) incidente sobre o salário base;\nXIX - Gratificação 50%: conforme dispõe o art.18, XXIV, da Lei 1.130/90;\nXX - Gratificação de R. T. I: poderá ser atribuída ao ocupante de Cargo em Comissão, considerado o nível de exigências técnicas para o exercício das atribuições inerentes ao cargo, até o limite de 100% (cem por cento) do salário base, vedado o recebimento concomitante com o pagamento de hora extra;\nXXI - Gratificação de Produtividade Fiscal: conforme Lei regulamentar;\nXXII - Hora Extraordinária: adicional por serviços extraordinários (hora extra) Retribuição devida ao servidor, correspondente à hora normal acrescida de no mínimo 50%, por hora que ultrapasse a jornada normal de trabalho, respeitado o limite de duas horas diárias, podendo este limite ser elevado nas atividades que não comportem interrupção;\nPraça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\nXXIII - Incentivo Zona Rural: será concedido aos servidores efetivos que forem relocados para desempenhar suas funções na zona rural do município de Jequié, no percentual de 20% do salário base, desde que o servidor não receba outra gratificação com a mesma finalidade, cessando o pagamento com o retorno para a sede do município;\nXXIV - Salário Família: Benefício concedido aos servidores ativos e inativos que tiverem dependentes e em conformidade com a legislação especifica;\nXXV - Vantagem Pessoal Nominalmente Identificada - VPNI;\nXXVI - Gratificação de Incentivo a Qualificação: será concedida aos servidores por conclusão de atividades hora/aula, cursos ou treinamentos relacionados à área de atuação no desempenho de suas funções, realizados por órgãos públicos das três esferas de governo ou órgãos privados reconhecidos pelo Ministério da Educação (MEC).\nParágrafo único - Na hipótese de ocorrer alteração no cumprimento dos requisitos do tempo de contribuição para aposentadoria previsto no inciso I, o limite máximo poderá ser majorado até 40% (quarenta por cento).\n"
+      },
+      "art-0073": {
+       "label": "Art.73",
+       "kind": "article",
+       "text": "Art.73 - Os adicionais por tempo de serviço (quinquênio), já concedidos aos servidores abrangidos por esta Lei, ficam transformados em anuênio.\n"
+      },
+      "art-0074": {
+       "label": "Art.74",
+       "kind": "article",
+       "text": "Art.74 - A Gratificação de Incentivo a Qualificação é uma vantagem pecuniária de caráter permanente vinculado à valorização e ao aprimoramento da qualificação dos servidores públicos. A Gratificação de Incentivo a Qualificação será concedida da seguinte forma:\n§ 1º - Para os cursos de no mínimo 120 (cento e vinte) horas, podendo ser apresentado apenas 01 (um) certificado ou fragmentado em até 04 (quatro) certificados, será concedido 5% (cinco por cento) sobre o salário base;\n§ 2º - Para os cursos de no mínimo 240 (duzentos e quarenta) horas, podendo ser apresentado apenas 01(um) certificado ou fragmentado em até 06 (seis) certificados, será concedido 10% (dez por cento) sobre o salário base;\n§ 3º- Para os cursos de no mínimo 480 (quatrocentas e oitenta) horas, podendo ser apresentado apenas 01(um) certificado ou fragmentado em até 08 (oito) certificados, será concedido 15% (quinze por cento) sobre o salário base;\n§ 4º - Os percentuais constantes dos incisos I a III deste artigo, não são cumulativos, sendo que o maior exclui o menor.\nPraça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\n§ 5º - Não se concede a gratificação prevista neste artigo aos servidores públicos em fase de cumprimento de estágio probatório, e quando o curso for requisito exigido para a progressão de carreira funcional.\n§ 6º - A gratificação de que trata o caput deste artigo se aplica aos cursos após aprovação desta Lei.\n"
+      },
+      "art-0075": {
+       "label": "Art.75",
+       "kind": "article",
+       "text": "Art.75 - Os cursos e/ou treinamentos disponibilizados pelas três esferas do governo aos órgãos da administração municipal deverá ter como prioridade o servidor público estável, como forma de maior aproveitamento do investimento público.\n"
+      },
+      "art-0076": {
+       "label": "Art.76",
+       "kind": "article",
+       "text": "Art.76 - O servidor beneficiado pela estabilidade econômica não terá prejuízos das outras vantagens e gratificações acima citadas.\n"
+      },
+      "art-0077": {
+       "label": "Art.77",
+       "kind": "article",
+       "text": "Art.77 - Não haverá em hipótese nenhuma, prejuízos das gratificações e direitos adquiridos respaldados em legislação.\n"
+      },
+      "art-0078": {
+       "label": "Art.78",
+       "kind": "article",
+       "text": "## CAPÍTULO X DA PROMOÇÃO\nArt.78 - A promoção consiste na passagem do servidor de um nível para outro, mediante conclusão de grau de escolaridade, cursos profissionalizantes, conclusão do ensino fundamental, médio, técnico, graduação, pós‐graduação lato sensu e stricto sensu.\n"
+      },
+      "art-0079": {
+       "label": "Art.79",
+       "kind": "article",
+       "text": "Art.79 - O procedimento de promoção ocorrerá somente ao final do interstício, mesmo que o servidor adquira a condição para mudança de classe durante o período de 36 (trinta e seis) meses correspondente ao interstício.\n"
+      },
+      "art-0080": {
+       "label": "Art.80",
+       "kind": "article",
+       "text": "Art.80 - Para os servidores que possuírem tempo para a aposentadoria, o prazo para promoção será reduzido para 24 (vinte e quatro) meses, desde que apresente certidão previdenciária comprovando já possuir tempo para a aposentadoria integral.\n"
+      },
+      "art-0081": {
+       "label": "Art.81",
+       "kind": "article",
+       "text": "Art.81 - A conclusão de ensino fundamental, médio, curso profissionalizante, curso técnico, graduações, pós-graduações, concluídos até a data da publicação desta lei serão considerados para fins de promoção, bem como os concluídos posteriormente, independente se vinculados ou não com o cargo e com a função do servidor.\n"
+      },
+      "art-0082": {
+       "label": "Art. 82",
+       "kind": "article",
+       "text": "Art. 82 - Os servidores serão promovidos, a partir do primeiro interstício, conforme equivalência abaixo, de nível e grau de escolaridade e/ou capacitação, organizada no Anexo VII:\nI a promoção dos Subgrupos F1, F2, F3 e LF será feita na seguinte sequência:\nconclusão do Ensino Médio, conclusão do Ensino Técnico ou Superior e Praça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br conclusão de Pós-Graduação, respeitando o interstício de 36 (trinta e seis) meses, e o posicionamento na classe correspondente, conforme o tempo de serviço;\nII a promoção dos Subgrupos M1, M2, M3, TF e LM será feita na seguinte sequência: conclusão do Ensino Técnico ou Superior, conclusão de Pós-Graduação lato sensu (especialização) e Pós-Graduação stricto sensu (Mestrado ou Doutorado), respeitando o interstício de 36 (trinta e seis) meses e o posicionamento na classe correspondente, conforme o tempo de serviço;\nIII a promoção dos Subgrupos S e LS será feita na seguinte sequência:\nconclusão de Pós-Graduação lato sensu (especialização), pós-graduação stricto sensu (Mestrado) e Pós-Graduação stricto sensu (Doutorado), respeitando o interstício de 36 (trinta e seis) meses e o posicionamento na classe correspondente, conforme o tempo de serviço;\nIV - os servidores que concluírem a pós-graduação, stricto sensu fora da sequência descrita: mestrado e doutorado, será considerada para fins de promoção a maior titulação.\n§ 1º - Os cursos concluídos deverão ser obrigatoriamente reconhecidos por instituições legalmente autorizadas e reconhecidas pelo Ministério da Educação ‐ MEC.\n§ 2º- Cada uma das categorias de cursos, referidas nos incisos I, II e III, deste artigo, corresponde a uma única oportunidade para cada curso.\n§ 3º - O avanço nos níveis a que se referem os incisos acima fica condicionado ao limite de três para todos os subgrupos, F1, F2, F3, M1, M2, M3, TF, S, LF, LM e LS, quais sejam: B, C e D.\n§ 4º - Será considerado especial para progressão da carreira de 24 (vinte e quatro) meses, aos servidores que comprovarem possuir tempo para aposentadoria, conforme dispõe o artigo 80º da presente Lei.\n"
+      },
+      "art-0083": {
+       "label": "Art.83",
+       "kind": "article",
+       "text": "Art.83 - O beneficio da promoção horizontal será suspenso quando o servidor:\nI - estiver cumprindo estágio probatório;\nII - estiver à disposição, sem ônus, de órgãos ou entidades não pertencentes à estrutura da Administração direta, autárquica e fundacional do Poder Executivo, Legislativo e Judiciário, ainda que em exercício de cargo em comissão ou função de confiança;\nPraça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\nIII - estiver em licença para tratar de assuntos particulares ou quando o período de licença corresponder, de forma parcial ou integral, ao período aquisitivo de cada progressão;\nIV - tiver sofrido penalidade de quatro advertências por escrito ou suspensão superior a 30 (trinta) dias, continuas ou não, em cada exercício;\nV - estiver em licença para tratamento de saúde por mais de 01 (um) ano, ininterruptamente, excetuando-se as licenças por acidente de trabalho;\nVI - tenha faltado ao serviço por 30 (trinta) dias alternados ou 25 (vinte e cinco) dias consecutivos, injustificadamente, em cada exercício;\nVII - estiver cumprindo pena de reclusão.\nParágrafo único - A contagem do prazo será iniciado a partir do dia subsequente ao do término do cumprimento da penalidade, da licença ou do afastamento;\n"
+      },
+      "art-0084": {
+       "label": "Art.84",
+       "kind": "article",
+       "text": "Art.84 - Para participar do procedimento de promoção, o servidor deverá apresentar até 60 (sessenta) dias, que antecede a data final de encerramento de cada interstício, o requerimento, juntamente com os documentos comprobatórios da escolaridade, à Secretaria Municipal de Administração que encaminhará à Comissão Permanente de Avaliação de Desempenho para que esta atualize o Formulário de Gestão Profissional do Servidor e proceda a ascensão deste para a classe seguinte.\nParágrafo único - No caso da conclusão do curso ocorrer até o ultimo dia, anterior ao final do interstício, apresentando a documentação legal, o servidor não será prejudicado em sua promoção.\n"
+      },
+      "art-0085": {
+       "label": "Art.85",
+       "kind": "article",
+       "text": "## CAPÍTULO XI DA QUALIFICAÇÃO PROFISSIONAL\nArt.85 - A qualificação profissional como pressuposto da valorização do servidor público, compreenderá programa de formação inicial, quando aplicável, constituído de segmentos teóricos e práticos e cursos regulares de aperfeiçoamento e especialização correspondentes à natureza e à exigência do respectivo cargo.\n"
+      },
+      "art-0086": {
+       "label": "Art.86",
+       "kind": "article",
+       "text": "Art.86 - A qualificação profissional de que trata o artigo anterior será planejada, organizada e executada de forma integrada ao sistema de cargos e carreiras.\nPraça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\n"
+      },
+      "art-0087": {
+       "label": "Art.87",
+       "kind": "article",
+       "text": "Art.87 - Os segmentos práticos inerentes aos cursos regulares de formação inicial serão executados, preferencialmente, nos respectivos órgãos e entidades, desde que preencham os requisitos e condições de adequação técnica e organizacional.\n"
+      },
+      "art-0088": {
+       "label": "Art.88",
+       "kind": "article",
+       "text": "Art.88 - Além dos cursos regulares poderão ser realizados outros eventos para aprimoramento do servidor, visando a permanente capacitação e o melhor desempenho funcional, desde que observados o interesse da Administração Pública, a programação previamente definida e o processo seletivo interno.\n"
+      },
+      "art-0089": {
+       "label": "Art.89",
+       "kind": "article",
+       "text": "## CAPÍTULO XII DA PROGRESSÃO\nArt.89 - Aos servidores efetivos fica assegurado o direito as progressões nos termos desta lei e demais dispositivos legais pertinentes.\n§1º - A progressão funcional do servidor efetivo será estruturada de forma vertical, fundamentada no tempo de serviço à administração pública.\n§ 2º - A cada classe corresponde uma faixa de vencimento, que são designadas de 01 (um) a 15 (quinze).\n§ 3º - A mudança de classe ocorrerá a cada 24 (vinte e quatro) meses de efetivo exercício do servidor no cargo, sendo garantido o tempo de serviço anterior à promulgação desta lei para todos os efeitos legais.\n"
+      },
+      "art-0090": {
+       "label": "Art.90",
+       "kind": "article",
+       "text": "Art.90 - Será declarada sem efeito a progressão salarial indevida, não ficando o servidor, nesse caso, obrigado a restituições, salvo se ficar configurada a má-fé ou induzimento a erro resultante de informações indevidas.\n"
+      },
+      "art-0091": {
+       "label": "Art.91",
+       "kind": "article",
+       "text": "## CAPÍTULO XIII DA POLÍTICA DE RECURSOS HUMANOS\nArt.91 - A política de cargos, carreira e remuneração de todos os servidores municipais, compete à Secretaria Municipal de Administração.\n"
+      },
+      "art-0092": {
+       "label": "Art.92",
+       "kind": "article",
+       "text": "Art.92 - Como parte da política de recursos humanos, o Município de Jequié-Bahia criará programas de capacitação compatíveis com a natureza e as exigências do cargo, tendo por objetivos:\nPraça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\nI - adequar as competências dos servidores efetivos aos objetivos institucionais nas diversas áreas de atuação;\nII - assegurar uma equipe qualificada que garanta a eficiência, a eficácia e a qualidade dos serviços prestados pelo Município de Jequié-Bahia;\nIII - Potencializar o componente da qualificação como elemento motivacional para a progressão e desenvolvimento pessoal e institucional;\nIV - Identificar necessidades de capacitação e demandas específicas de desenvolvimento;\nV - Possibilitar a progressão funcional;\nVI - Dotar o servidor de conhecimentos e técnicas que propiciem o melhor desempenho de suas atividades, mantendo permanentemente atualizado sobre novos procedimentos e preparando-o para a execução de tarefas mais complexas com vistas ao desenvolvimento funcional.\n"
+      },
+      "art-0093": {
+       "label": "Art. 93",
+       "kind": "article",
+       "text": "Art. 93 - O servidor efetivo e estável que estiver no exercício das atribuições do cargo em carreira poderá requerer licença, sem prejuízo da remuneração do cargo para realização de curso de Pós‐Graduação stricto sensu (Mestrado e/ou Doutorado), desde que assuma o compromisso de defesa de dissertação da tese em tema que tenha afinidade com o cargo que ocupa na Administração Pública Municipal.\n§1º - Para obtenção de licença remunerada pela Administração Municipal, o servidor firmará compromisso, mediante termo de confissão de dívida, de:\nI imediatamente após o retorno ou conclusão do curso, se manter no efetivo exercício do cargo durante período igual ao do afastamento ou ao período de duração do curso;\nII - não desistir do curso e concluir todas as suas fases, inclusive defesa de dissertação ou tese, quando couber;\nIII - ressarcir os valores de remuneração recebida nas hipóteses de:\na) demissão;\nb) exoneração a pedido, no período previsto no inciso I;\nc) desistência do curso.\n§2º - Será de competência da Comissão de Avaliação de Desempenho Funcional a Praça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br avaliar e emitir parecer acerca da licença de que trata o caput deste artigo.\n§ 3º - A concessão dos benefícios previstos neste artigo corresponde a uma única oportunidade para cada Curso de Pós‐Graduação stricto sensu.\n§ 4º - Durante o período em que durar a licença de que trata o caput do presente artigo, o servidor estará proibido de exercer qualquer atividade remunerada, tanto na administração pública como na iniciativa privada.\n"
+      },
+      "art-0094": {
+       "label": "Art.94",
+       "kind": "article",
+       "text": "Art.94 - Será garantido horário especial, com compensação de carga horária, para os servidores que cursarem o ensino Fundamental, Médio, Técnico, Graduação e Pós-Graduação lato sensu.\n§ 1º - No caso de incompatibilidade com a compensação de jornada de trabalho, o servidor não será prejudicado.\n§ 2º - Ao servidor beneficiário do horário especial de trabalho, será exigido que o mesmo não desista do curso, bem como seja o curso concluído com aproveitamento, sob pena de ser obrigado a devolver os valores recebidos a titulo de verba salarial.\n"
+      },
+      "art-0095": {
+       "label": "Art.95",
+       "kind": "article",
+       "text": "Art.95 - Os programas de qualificação profissional deverão estar de acordo com:\nI - o Plano de Governo;\nII- as prioridades das diversas áreas da Administração Municipal;\nIII - a política de recursos humanos;\nIV - a política de capacitação definida nas diversas áreas da Administração Municipal.\nParágrafo único - Os cursos de capacitação, oferecidos pelo município será prioritariamente destinado aos servidores efetivos, e, de maneira subsidiaria aos ocupantes dos cargos temporários.\n"
+      },
+      "art-0096": {
+       "label": "Art.96",
+       "kind": "article",
+       "text": "## CAPÍTULO XIV DAS DISPOSIÇÕES FINAIS E TRANSITÓRIAS\nArt.96 - As descrições das atribuições dos cargos e os requisitos básicos dos cargos fazem parte desta lei, conforme Anexo IX.\n"
+      },
+      "art-0097": {
+       "label": "Art.97",
+       "kind": "article",
+       "text": "Art.97 - São partes integrantes e indissolúveis da presente Lei os Anexos I, II, III, IV, V, VI, VII, VIII e IX.\nPraça Duque de Caxias, s/n, Jequiezinho, Jequié-BA - Tel. (73) 3526-8031 - Telefax (73) 3526-8030 CEP 45206-903 - Jequié-Ba - e-mail:pmj@jequie.ba.gov.br\n"
+      },
+      "art-0098": {
+       "label": "Art.98",
+       "kind": "article",
+       "text": "Art.98 - A concessão da licença prevista no art. 18, XV, da Lei 1.130/90, será condicionada ao prévio requerimento do servidor junto ao Protocolo Geral do Município de Jequié-Bahia e não poderá ultrapassar o período de 02(dois) anos.\n§ 1º - Para requerer a Licença de que trata o caput deste artigo, o servidor deverá ter cumprido o estágio probatório de 36 (trinta e seis) meses, período no qual é avaliada a sua aptidão e capacidade para o cargo que ocupa.\n§ 2º -O tempo em que o servidor se encontrar em fruição da Licença para tratar de interesse particular não será computado como tempo de serviço, não sendo aproveitado para a sua progressão, promoção e para a sua aposentadoria.\n"
+      },
+      "art-0099": {
+       "label": "Art.99",
+       "kind": "article",
+       "text": "Art.99 - A partir do ano 2017, o mês de março será considerado data-base das revisões dos vencimentos dos servidores ativos e inativos da Administração Direta, Autarquias e Fundações Públicas do Município de Jequié - Bahia.\n"
+      },
+      "art-0100": {
+       "label": "Art. 100",
+       "kind": "article",
+       "text": "Art. 100 - O novo enquadramento dos servidores municipais decorrente da presente Lei, e seu respectivo impacto financeiro em contracheques dos servidores, entrarão em vigor a partir de 01/03/2017.\n"
+      },
+      "art-0101": {
+       "label": "Art.101",
+       "kind": "article",
+       "text": "Art.101 - Esta Lei entrará em vigor na data de sua publicação, revogando todas as demais disposições em contrário.\nRegistre - se e Publique-se.\nSECRETARIA MUNICIPAL DE GOVERNO, EM 01 DE JULHO DE 2016\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.992, de 1 de julho de 2016; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
