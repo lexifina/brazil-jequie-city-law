@@ -1,0 +1,787 @@
+{
+ "country": {
+  "code": "BR-BA-JEQUIE",
+  "name": "Jequié",
+  "slug": "brazil-jequie-city",
+  "lang": "pt",
+  "tz": "America/Bahia",
+  "future_branch": "futuro",
+  "publisher": {
+   "name": "Câmara Municipal de Jequié (SAPL)",
+   "email": "sapl@jequie.ba.leg.br.invalid"
+  },
+  "default_in_force_rule": {
+   "text": "Decreto-Lei 4.657/1942 (LINDB) art. 1: unless it says otherwise, a law takes effect 45 days after its official publication. This record takes in only municipal laws whose own vigência clause says they take effect on their publication (or signature), and dates each by the publication date the Câmara's SAPL records for it (else by its date).",
+   "source": "https://www.planalto.gov.br/ccivil_03/decreto-lei/del4657compilado.htm"
+  },
+  "licence_note": "Texts: Câmara Municipal de Jequié, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.jequie.ba.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative."
+ },
+ "sources": [
+  {
+   "name": "Câmara Municipal de Jequié, SAPL: records of the municipal laws and their PDFs (newest first)",
+   "url": "https://sapl.jequie.ba.leg.br/norma/pesquisar",
+   "retrieved": "2026-11-06",
+   "licence": "Texts: Câmara Municipal de Jequié, SAPL (Sistema de Apoio ao Processo Legislativo), sapl.jequie.ba.leg.br; SAPL: \"Conteúdo e dados sob licença Creative Commons 4.0 Atribuir Fonte - Compartilhar Igual\". Lei 9.610/1998 art. 8 IV: the texts of laws and other official acts are not protected by copyright. Non-official text: only the official gazette is authoritative.",
+   "notes": "14 acts in this part."
+  }
+ ],
+ "laws": {
+  "lei-1999-01493": {
+   "label": "Lei nº 1.493, de 3 de dezembro de 1999",
+   "title": "DISPÕEM SOBRE SANÇÕES A ESTABELECIMENTOS BANCÁRIOS INFRATORES DOS DIREITOS DOS USUÁRIOS DE SEUS SERVIÇOS E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "1999-12-03",
+   "published": null,
+   "url": "https://sapl.jequie.ba.leg.br/norma/1064",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1999-01492": {
+   "label": "Lei nº 1.492, de 3 de dezembro de 1999",
+   "title": "CONCEDE ANISTIA EM CARÁTER GERAL DE PENALIDADES RELATIVAS AO IMPOSTO PREDIAL E TERRITORIAL URBANO- IPTU, FIXA TETO REMUNERATÓRIO E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "1999-12-03",
+   "published": null,
+   "url": "https://sapl.jequie.ba.leg.br/norma/1063",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1999-01489": {
+   "label": "Lei nº 1.489, de 5 de novembro de 1999",
+   "title": "DENOMINA BAIRRO ITAIGARA TODA A ÁREA ABRANGIDA PELO LOTEAMENTO ITAIGARA.",
+   "kind": "law",
+   "enacted": "1999-11-05",
+   "published": null,
+   "url": "https://sapl.jequie.ba.leg.br/norma/1060",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1999-01488": {
+   "label": "Lei nº 1.488, de 5 de novembro de 1999",
+   "title": "DENOMINA DE RUA WALMIR PELEGRINE A ATUAL TRAVESSA CLÓVIS BARRETO, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "1999-11-05",
+   "published": null,
+   "url": "https://sapl.jequie.ba.leg.br/norma/1059",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1999-01487": {
+   "label": "Lei nº 1.487, de 20 de outubro de 1999",
+   "title": "DENOMINA DE PRAÇA DEPUTADO LUÍS EDUARDO MAGALHÃES, A ATUAL LOCALIDADE DENOMINADA DE PRAÇA BRINCO DE OURO, NO ALTO DA BELA VISTA, E DÁ OUTRAS PROVIDÊNCIAS",
+   "kind": "law",
+   "enacted": "1999-10-20",
+   "published": null,
+   "url": "https://sapl.jequie.ba.leg.br/norma/1058",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1999-01486": {
+   "label": "Lei nº 1.486, de 1 de outubro de 1999",
+   "title": "DENOMINA DE \"PROFESSOR MARCELINO JOSÉ DOS SANTOS\" A ESCOLA DO BOQUEIRÃO DE ITAJURU.",
+   "kind": "law",
+   "enacted": "1999-10-01",
+   "published": null,
+   "url": "https://sapl.jequie.ba.leg.br/norma/1057",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1999-01485": {
+   "label": "Lei nº 1.485, de 26 de setembro de 1999",
+   "title": "AUTORIZA O PODER EXECUTIVO A DOAR GLEBA DE TERRA PÚBLICA MUNICIPAL QUE INDICA, PARA UESB - UNIVERSIDADE ESTADUAL DO SUDOESTE DA BAHIA.",
+   "kind": "law",
+   "enacted": "1999-09-26",
+   "published": null,
+   "url": "https://sapl.jequie.ba.leg.br/norma/1056",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1999-01482": {
+   "label": "Lei nº 1.482, de 7 de julho de 1999",
+   "title": "ESTABELECE A OBRIGATORIEDADE NOS ESTABELECIMENTOS COMERCIAIS DO TIPO RESTAURANTES E LANCHONETES, UM ESPAÇO RESERVADO PARA FUMANTES.",
+   "kind": "law",
+   "enacted": "1999-07-07",
+   "published": null,
+   "url": "https://sapl.jequie.ba.leg.br/norma/1053",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1999-01481": {
+   "label": "Lei nº 1.481, de 23 de junho de 1999",
+   "title": "APÕE DENOMINAÇÃO EM LOTEAMENTO DE PROPRIEDADE DO MUNICÍPIO; AUTORIZA OUTORGA DE DOAÇÃO A PESSOAS CARENTES, E DÁ OUTRAS PROVIDÊNCIAS",
+   "kind": "law",
+   "enacted": "1999-06-23",
+   "published": null,
+   "url": "https://sapl.jequie.ba.leg.br/norma/1052",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1999-01478": {
+   "label": "Lei nº 1.478, de 28 de maio de 1999",
+   "title": "INSTITUI O DIA MUNICIPAL DA BELEZA NEGRA E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "1999-05-28",
+   "published": null,
+   "url": "https://sapl.jequie.ba.leg.br/norma/1049",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1999-01477": {
+   "label": "Lei nº 1.477, de 28 de maio de 1999",
+   "title": "AUTORIZA REALIZAÇÃO DE CONCURSO PÚBLICO PARA O MAGISTÉRIO MUNICIPAL CRIANDO OS RESPECTIVOS CARGOS E VAGAS, E DÁ OUTRAS PROVIDÊNCIAS.",
+   "kind": "law",
+   "enacted": "1999-05-28",
+   "published": null,
+   "url": "https://sapl.jequie.ba.leg.br/norma/1048",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1999-01480": {
+   "label": "Lei nº 1.480, de 6 de maio de 1999",
+   "title": "DENOMINA DE QUADRA POLIESPORTIVA KLEBER BARRETO A QUADRA POLIESPORTIVA DO HORTO FLORESTAL, E DÁ OUTRAS PROVIDÊNCIAS",
+   "kind": "law",
+   "enacted": "1999-05-06",
+   "published": null,
+   "url": "https://sapl.jequie.ba.leg.br/norma/1051",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1999-01476": {
+   "label": "Lei nº 1.476, de 6 de maio de 1999",
+   "title": "DENOMINA DE RAMIRO TOURINHO O LARGO SITUADO NO CONJUNTO HABITACIONAL SÃO JUDAS TADEU - MUTIRÃO E DÁ OUTRAS PROVIDÊNCIAS .",
+   "kind": "law",
+   "enacted": "1999-05-06",
+   "published": null,
+   "url": "https://sapl.jequie.ba.leg.br/norma/1047",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  },
+  "lei-1999-01475": {
+   "label": "Lei nº 1.475, de 6 de maio de 1999",
+   "title": "CONSIDERA DE UTILIDADE PÚBLICA MUNICIPAL A ASSOCIAÇÃO BRASILEIRA DE ODONTOLOGIA - SUB SECÇÃO DE JEQUIÉ - BAHIA.",
+   "kind": "law",
+   "enacted": "1999-05-06",
+   "published": null,
+   "url": "https://sapl.jequie.ba.leg.br/norma/1046",
+   "temporary_until": null,
+   "restores": null,
+   "note": null
+  }
+ },
+ "acts": [
+  {
+   "slug": "lei-1999-01493",
+   "short": "Lei 1493/1999",
+   "title": "Lei nº 1.493, de 3 de dezembro de 1999",
+   "url": "https://sapl.jequie.ba.leg.br/norma/1064",
+   "first_law": "lei-1999-01493",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1999-12-03",
+     "source_url": "https://sapl.jequie.ba.leg.br/media/sapl/public/normajuridica/1999/1064/lei1493.pdf",
+     "sha256": "ec9e61313c5c2c98423053d21ab0ef3a13a47a7acfc7794c858c95c3d35bba44",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 1.493/1999 DISPÕEM SOBRE SANÇÕES A ESTABELECIMENTOS BANCÁRIOS INFRATORES DOS DIREITOS DOS USUÁRIOS DE SEUS SERVIÇOS E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO MUNICIPAL DE JEQUIÉ, Estado da Bahia, no uso de suas atribuições legais, faz saber que a Câmara Municipal aprovou e, EU sanciono a presente Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Poder Executivo Municipal autorizado a aplicar sanções quando dos abusos ou infrações cometidas pelos estabelecimentos bancários no que se refere ao tempo de espera para atendimento de seus clientes.\nParágrafo único - Para os efeitos desta Lei, entende-se como cliente todo e qualquer usuário dos serviços bancários, nas filas de esperas dos guichês de caixa convencionais e das máquinas eletrônicas informatizadas de auto-atendimento, para pagamentos ou recebimentos de importâncias relativas a procedimentos bancários de qualquer natureza.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Caracterizam-se abusos ou infrações para efeito desta Lei, aqueles casos em que, comprovadamente, o cliente seja constrangido a um tempo de espera superior a 20 (vinte) minutos nos dias de normais expedientes e superior a 35 (trinta e cinco) minutos nos dias de expediente após feriados prolongados, casos em que os estabelecimentos bancários ficam fechados por 3 (três) dias, ou mais, consecutivos.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Para comprovação do tempo de espera, os estabelecimentos bancários fornecerão aos clientes de seus serviços o bilhete da senha do atendimento, onde constará impresso mecanicamente o horário de recebimento da senha e o horário do atendimento.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Cabe aos estabelecimentos bancários implantar, no prazo de 60 (sessenta) dias, contados a partir da promulgação desta Lei, os procedimentos necessários para o cumprimento do disposto no art. 2º, bem como adaptar-se ao sistema de atendimento previsto no art. 3º desta Lei.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - O descumprimento do disposto nesta Lei, sujeita os estabelecimentos bancários infratores às seguintes penalidades:\nI.\nAdvertência;\nII.\nMulta de 1000 (mil) UFIRs (Unidade Fiscal de Referência), nos casos da primeira reincidência;\nIII. Multa de 2000 (duas mil) UFIRs (Unidade Fiscal de Referência), nos casos da segunda reincidência;\nIV. Multa de 5000 (cinco mil) UFIRs (Unidade Fiscal de Referência), nos casos a partir da terceira reincidência.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - As penalidades previstas no artigo anterior serão aplicadas após denúncias de clientes prejudicados pelo descumprimento do disposto nesta Lei, pessoas físicas ou entidades legalmente constituídas à Comissão de Direitos Humanos, Defesa do Consumidor e Meio Ambiente da Câmara Municipal de Jequié, acompanhadas da documentação comprobatória da infração, na forma do Art. 3º, e, após a apuração devida dos fatos, a mencionada Comissão encaminhará pedido de providência à Procuradoria Geral do Município, para aplicação das sanções desta Lei, através do setor competente do poder Executivo.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - O Poder Executivo regulamentará esta Lei no Prazo de 30 (trinta) dias a partir de sua publicação.\n"
+      },
+      "art-0008": {
+       "label": "Art. 8º",
+       "kind": "article",
+       "text": "Art. 8º - Esta Lei entra em vigor na data de sua publicação, revogadas as disposições em contrário.\nRegistre-se e Publique-se GABINETE DO PREFEITO MUNICIPAL DE JEQUIÉ, EM 03 DE DEZEMBRO DE 1999.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.493, de 3 de dezembro de 1999; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1999-01492",
+   "short": "Lei 1492/1999",
+   "title": "Lei nº 1.492, de 3 de dezembro de 1999",
+   "url": "https://sapl.jequie.ba.leg.br/norma/1063",
+   "first_law": "lei-1999-01492",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1999-12-03",
+     "source_url": "https://sapl.jequie.ba.leg.br/media/sapl/public/normajuridica/1999/1063/lei1492.pdf",
+     "sha256": "3d91c5796221f8a480276d94411a17a1e42448bbccf9e618f32fc2e7870e569f",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 1.492/1999 CONCEDE ANISTIA EM CARÁTER GERAL DE PENALIDADES RELATIVAS AO IMPOSTO PREDIAL E TERRITORIAL URBANO- IPTU, FIXA TETO REMUNERATÓRIO E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO MUNICIPAL DE JEQUIÉ - ESTADO DA BAHIA, faço saber que a Câmara Municipal aprovou, e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Na forma do Art. 137 e 138, inciso I, alínea a, da Lei, n.º 1.083/89, de 11 de janeiro de 1989, Código Tributário Municipal, ficam anistiados, parcialmente, dos juros e multas fiscais, os contribuintes tributários do Imposto Predial e Territorial Urbano - IPTU, do Município de Jequié.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A anistia tributária prevista no artigo 1º desta Lei refere-se às penalidades de juros e multas incidentes sobre os débitos fiscais do Imposto Predial e Territorial Urbano - IPTU, apurados até o exercício financeiro de mil novecentos e noventa e nove (1999), e alcança inclusive os débitos inscritos na dívida ativa, bem como aqueles que estiverem judicialmente executados.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - O benefício concedido em decorrência desta Lei, poderá ser requerido até o 60º (sexagésimo) dia, consecutivo e ininterrupto, da data de sanção exarada pelo Chefe do Poder Executivo, não se computando o dies a quo e considerando-se o dies ad quem, para contagem do prazo.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Dentro do prazo estipulado no artigo anterior, o contribuinte poderá requerer o resgate do débito com a Fazenda Pública, em até ( 06 ) parcelas mensais, iguais e consecutivas, caso em que a anistia dos juros e multas será fixada nos seguintes percentuais:\na) Pagamento em quatro (04) parcelas, anistia de 100% (cem por cento), dos juros e multas;\nb) Pagamento em cinco (05) parcelas, abatimento de 75% (setenta e cinco por cento), dos juros e multas;\nc) Pagamento em seis (06) parcelas, abatimento de 50% (cinqüenta por cento), dos juros e multas\n§ 1º - O contribuinte que optar pelo pagamento do débito tributário em parcelas, deverá resgatar a primeira no ato da solicitação do parcelamento, e as demais serão convertidas em UFIR - Unidade Fiscal de Referência, pagáveis todos os trintas (30) dias subseqüentes a data do primeiro vencimento.\n§ 2º - Para obter o parcelamento aludido nesta lei, o contribuinte deverá requerer a sua pretensão em formulário apropriado, dirigido ao Secretário da Fazenda, ou ao Procurador Geral do Município , em caso do débito estar inscrito na dívida ativa ou judicialmente executado .\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - O benefício concedido em decorrência desta lei, alcançará todos os contribuintes tributários que estiverem em débito com a Fazenda Municipal, relativamente ao IPTU - Imposto Predial e Territorial Urbano, incluindo a renegociação dos que negociaram anteriormente e não quitaram, bem como, dos que estejam inscritos na dívida ativa ou executados judicialmente .\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - Ao Fiscal de Tributos Municipal, investido em cargo comissionado da estrutura da Secretaria Municipal da Fazenda, cujo cargo envolva a administração, manipulação ou gerenciamento de valores pecuniários, fica assegurado a pontuação da produtividade prevista na Lei 1.400/96 limitada a setenta por cento (70%) do teto estabelecido no § 1º, art. 4º do mesmo diploma legal .\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Esta Lei entrará em vigor na data de sua publicação, revogadas todas as disposições em contrário .\nRegistre-se e Publique-se GABINETE DO PREFEITO MUNICIPAL DE JEQUIÉ, EM 03 DE DEZEMBRO DE 1999.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.492, de 3 de dezembro de 1999; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1999-01489",
+   "short": "Lei 1489/1999",
+   "title": "Lei nº 1.489, de 5 de novembro de 1999",
+   "url": "https://sapl.jequie.ba.leg.br/norma/1060",
+   "first_law": "lei-1999-01489",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1999-11-05",
+     "source_url": "https://sapl.jequie.ba.leg.br/media/sapl/public/normajuridica/1999/1060/lei1489.pdf",
+     "sha256": "ee23842887a39a267997ddfa60286d2af30adc4dea7b23f96b2dfeb5a956b851",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 1.489/99 DENOMINA BAIRRO ITAIGARA TODA A ÁREA ABRANGIDA PELO LOTEAMENTO ITAIGARA.\nO PREFEITO MUNICIPAL DE JEQUIÉ - ESTADO DA BAHIA, faz saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominado de Bairro Itaigara toda a área ocupada pelo Loteamento Itaigara.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nREGISTRE-SE E PUBLIQUE-SE GABINETE DO PREFEITO MUNICIPAL DE JEQUIÉ, em 05 de novembro de 1999.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.489, de 5 de novembro de 1999; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1999-01488",
+   "short": "Lei 1488/1999",
+   "title": "Lei nº 1.488, de 5 de novembro de 1999",
+   "url": "https://sapl.jequie.ba.leg.br/norma/1059",
+   "first_law": "lei-1999-01488",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1999-11-05",
+     "source_url": "https://sapl.jequie.ba.leg.br/media/sapl/public/normajuridica/1999/1059/lei1488.pdf",
+     "sha256": "d1ac849049e826824970878e994dba782cdc917c4840d68e5a108fcfb321c6e9",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 1.488/99 DENOMINA DE RUA WALMIR PELEGRINE A ATUAL TRAVESSA CLÓVIS BARRETO, E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO MUNICIPAL DE JEQUIÉ - ESTADO DA BAHIA, faz saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominado de Rua Walmir Pelegrine a atual Travessa Clovis Barreto, no bairro do São Luiz.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O órgão competente do Poder Executivo Municipal tomará as providências cabíveis para que sejam feitas as comunicações necessárias aos Correios e telégrafos, à Telebahia, à Coelba e a Embasa, assim como aos seus moradores.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nREGISTRE-SE E PUBLIQUE-SE GABINETE DO PREFEITO MUNICIPAL DE JEQUIÉ, em 05 de novembro de 1999.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.488, de 5 de novembro de 1999; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1999-01487",
+   "short": "Lei 1487/1999",
+   "title": "Lei nº 1.487, de 20 de outubro de 1999",
+   "url": "https://sapl.jequie.ba.leg.br/norma/1058",
+   "first_law": "lei-1999-01487",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1999-10-20",
+     "source_url": "https://sapl.jequie.ba.leg.br/media/sapl/public/normajuridica/1999/1058/lei1487.pdf",
+     "sha256": "0e56384e8f1e3e3de8ddc19e2e70c4c46f553f3e476f91e195bf9a274e701d51",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 1487/99 DENOMINA DE PRAÇA DEPUTADO LUÍS EDUARDO MAGALHÃES, A ATUAL LOCALIDADE DENOMINADA DE PRAÇA BRINCO DE OURO, NO ALTO DA BELA VISTA, E DÁ OUTRAS PROVIDÊNCIAS .\nO PREFEITO MUNICIPAL DE JEQUIÉ, ESTADO DA BAHIA, faço saber que a Câmara aprovou, e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominado de Praça Deputado Luís Eduardo Magalhães, a localidade denominada de Praça Brinco de Ouro, no Alto da Bela Vista, Jequiezinho.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º-Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nREGISTRE-SE E PUBLIQUE-SE GABINETE DO PREFEITO MUNICIPAL DE JEQUIÉ, em 20 de outubro de 1999.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.487, de 20 de outubro de 1999; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1999-01486",
+   "short": "Lei 1486/1999",
+   "title": "Lei nº 1.486, de 1 de outubro de 1999",
+   "url": "https://sapl.jequie.ba.leg.br/norma/1057",
+   "first_law": "lei-1999-01486",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1999-10-01",
+     "source_url": "https://sapl.jequie.ba.leg.br/media/sapl/public/normajuridica/1999/1057/lei1486.pdf",
+     "sha256": "0d92f68093af6b31a043baed1ba68658d530190ce1fa9fd3d8e4e00c19f07292",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 1.486/1999 DENOMINA DE \"PROFESSOR MARCELINO JOSÉ DOS SANTOS\" A ESCOLA DO BOQUEIRÃO DE ITAJURU.\nO PREFEITO MUNICIPAL DE JEQUIÉ - ESTADO DA BAHIA, faço saber que a Câmara Municipal aprovou e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominado de \"Professor Marcelino José dos Santos\" a Escola do Boqueirão de Itajuru.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nRegistre-se e Publique-se GABINETE DO PREFEITO MUNICIPAL DE JEQUIÉ, EM 01 DE OUTUBRO DE 1999.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.486, de 1 de outubro de 1999; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1999-01485",
+   "short": "Lei 1485/1999",
+   "title": "Lei nº 1.485, de 26 de setembro de 1999",
+   "url": "https://sapl.jequie.ba.leg.br/norma/1056",
+   "first_law": "lei-1999-01485",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1999-09-26",
+     "source_url": "https://sapl.jequie.ba.leg.br/media/sapl/public/normajuridica/1999/1056/lei1485.pdf",
+     "sha256": "044e56219f4c4df9539f76eba9867e943e5e165dd809d934f3647d918b0ed006",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 1.485/99 AUTORIZA O PODER EXECUTIVO A DOAR GLEBA DE TERRA PÚBLICA MUNICIPAL QUE INDICA, PARA UESB - UNIVERSIDADE ESTADUAL DO SUDOESTE DA BAHIA.\nO PREFEITO MUNICIPAL DE JEQUIÉ - ESTADO DA BAHIA, faz saber que a Câmara Municipal aprovou, e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica o Chefe do Poder Executivo autorizado a transferir para propriedade da UESB - Universidade Estadual do Sudoeste da Bahia, a área de terras de propriedade do Município de Jequié, abaixo descrita e caracterizada em memorial técnico de engenharia, devidamente registrada no Cartório do 1º Ofício do Registro de Imóveis no livro 3 - AR, às fls. 38, número de 40.614, em data de 28/agosto/1969, pelo Oficial Umberto Madalena Biondi, situada no Centro Administrativo Antônio Carlos Magalhães nesta cidade:\n\"O imóvel é delimitado por um polígono irregular cuja descrição se inicia no ponto 0 (zero), seguindo a até o ponto 1, por ESTRADA, na extensão de 50,713m, no rumo de 61 graus, 37 minutos e 04 segundos NW, confrontando com RUA PERIMENTRAL II; do ponto 1 segue até o ponto 2, por ESTRADA, na extensão de 68,380m, no rumo de 16 graus, 44 minutos e 13 segundos SW, confrontando com a RUA TAL; do ponto 2 segue até o ponto 3, por MURO, na extensão de 37,257m, no rumo de 74 graus, 54 minutos e 21 segundos SE, confrontando com ESCOLA ROSA LEVITA. Finalmente, do ponto 3 segue até o ponto 0 (zero), início da descrição, por CERCA, na extensão de 58,413m, no rumo de 29 graus, 01 minuto e 14 segundos NE, confrontando com SINDICATO DOS TAXISTAS DE JEQUIÉ\".\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - A UESB destinará a gleba de terras cuja doação é autorizada para expansão do Campus Universitário de Jequié, podendo inclusive celebrar qualquer negócio jurídico com outra instituição, objetivando obter área de terras lindeira ao local onde está instalado o Campus.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Para cumprimento da autorização ora outorgada, o Chefe do Executivo Municipal poderá subscrever escrituras públicas ou quaisquer outros instrumentos jurídicos, públicos ou particulares, que se fizerem necessários.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entrará em vigor na data da sua publicação, revogadas todas as disposições em contrário.\nREGISTRE-SE E PUBLIQUE-SE GABINETE DO PREFEITO MUNICIPAL DE JEQUIÉ, em 26 de setembro de 1999.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.485, de 26 de setembro de 1999; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1999-01482",
+   "short": "Lei 1482/1999",
+   "title": "Lei nº 1.482, de 7 de julho de 1999",
+   "url": "https://sapl.jequie.ba.leg.br/norma/1053",
+   "first_law": "lei-1999-01482",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1999-07-07",
+     "source_url": "https://sapl.jequie.ba.leg.br/media/sapl/public/normajuridica/1999/1053/lei1482.pdf",
+     "sha256": "5b49f3c8ae4c30faa5c3a0382067acb30a53c4c84db85347f59ff16982bb9d29",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 1.482/1999 ESTABELECE A OBRIGATORIEDADE NOS ESTABELECIMENTOS COMERCIAIS DO TIPO RESTAURANTES E LANCHONETES, UM ESPAÇO RESERVADO PARA FUMANTES.\nO PREFEITO MUNICIPAL DE JEQUIÉ - ESTADO DA BAHIA, faço saber que a Câmara Municipal aprovou, e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica estabelecida a obrigatoriedade de todos estabelecimentos comerciais do tipo restaurantes e lanchonetes, reservarem um espaço para fumantes, contendo um indicativo no respectivo recinto.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O Órgão competente do Poder Executivo Municipal, tomará as providências cabíveis que sejam feitas as inspeções, visando preservar \"caput\" do artigo 1º.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nRegistre-se e Publique-se GABINETE DO PREFEITO MUNICIPAL DE JEQUIÉ, EM 07 DE JULHO DE 1999.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.482, de 7 de julho de 1999; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1999-01481",
+   "short": "Lei 1481/1999",
+   "title": "Lei nº 1.481, de 23 de junho de 1999",
+   "url": "https://sapl.jequie.ba.leg.br/norma/1052",
+   "first_law": "lei-1999-01481",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1999-06-23",
+     "source_url": "https://sapl.jequie.ba.leg.br/media/sapl/public/normajuridica/1999/1052/lei1481.pdf",
+     "sha256": "a06d8bfc1a2baa26b1bb7bf28c7d027ee492732a34a798dcd5f8b3297ed2b818",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 1.481/1999 APÕE DENOMINAÇÃO EM LOTEAMENTO DE PROPRIEDADE DO MUNICÍPIO; AUTORIZA OUTORGA DE DOAÇÃO A PESSOAS CARENTES, E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO MUNICIPAL DE JEQUIÉ - ESTADO DA BAHIA, faço saber que a Câmara de Vereadores aprovou, e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominado de Loteamento Popular São Judas Tadeu, o parcelamento de solo urbano de propriedade do Município de Jequié, situado no bairro do mesmo nome, Distrito Sede, devidamente registrado no Cartório Registral Imobiliário desta Comarca, destinado, unicamente, a construções residenciais de baixa renda.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica o Chefe do Poder Executivo autorizado a outorgar Escritura Pública de Doação a pessoas carentes que já estiveram fixadas no Loteamento, com residência construídas, ou que já tenham posse direta de lotes transferidas pelo Executivo.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Havendo ainda lotes de terras disponíveis ou remanescentes, fica autorizado o Chefe do Executivo Municipal a doa-los a pessoas carentes da comunidade.\nParágrafo Único - Em qualquer das hipóteses previstas no \"caput\" deste artigo e no artigo 2º anterior, a doação efetuada pelo município não acarretará incidência do Imposto de Transmissão de Bens Imóveis ITBI, sobre o imóvel dado.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - A Escritura Pública de Doação de lotes, outorgada em favor das pessoas carentes beneficiadas deverá estabelecer, obrigatoriamente, o prazo de dois anos para início da construção da casa residencial do donatário, sob pena de reversão do imóvel para o Poder Público Municipal.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Fica terminantemente proibido a possibilidade de outorga pelo município, de mais de um lote de terras para cada pessoa carente, vedado, ainda, a outorga para menores.\nParágrafo Único - Em caso de conjugues ou concubinos, ambos não poderão ser beneficiados, de tal ordem que, a doação de lote para qualquer deles, impedirá a outorga para o outro.\n"
+      },
+      "art-0006": {
+       "label": "Art. 6º",
+       "kind": "article",
+       "text": "Art. 6º - O Poder Executivo Municipal, poderá estimular os donatários de lotes a construírem suas casas residenciais, mediante administração direta de mutirões, onde preste auxílio com material de solo e cimento, e os beneficiados concorram com a força trabalho.\n"
+      },
+      "art-0007": {
+       "label": "Art. 7º",
+       "kind": "article",
+       "text": "Art. 7º - Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nRegistre-se e Publique-se GABINETE DO PREFEITO MUNICIPAL DE JEQUIÉ, EM 23 DE JUNHO DE 1999.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.481, de 23 de junho de 1999; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1999-01478",
+   "short": "Lei 1478/1999",
+   "title": "Lei nº 1.478, de 28 de maio de 1999",
+   "url": "https://sapl.jequie.ba.leg.br/norma/1049",
+   "first_law": "lei-1999-01478",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1999-05-28",
+     "source_url": "https://sapl.jequie.ba.leg.br/media/sapl/public/normajuridica/1999/1049/lei1478.pdf",
+     "sha256": "c6d27e0fd6a7338eced35c67521b06e0e479b3223efc458f1cfcf2816059eb99",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 1.478/99 INSTITUI O DIA MUNICIPAL DA BELEZA NEGRA E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO MUNICIPAL DE JEQUIÉ, ESTADO DA BAHIA, faço saber que a Câmara aprovou, e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica estabelecido o dia 20 de novembro como o Dia Municipal da Beleza Negra, no Município de Jequié, em amplitude com as comemorações do Dia Nacional da Consciência Negra comemorado nacionalmente na mesma data.\nParágrafo Único - A comemoração do Dia Municipal da Beleza Negra poderá ser comemorada fora da data estabelecida por esta Lei, desde que a decisão seja de comum acordo entre o Poder Executivo Municipal e os representantes do Movimento Negro, não podendo no entanto ultrapassar o período de três dias anteriores ou posteriores .\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica o Poder Executivo Municipal obrigado a incluir o Dia Municipal da Beleza Negra no calendário de eventos culturais do Município.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Fica o Poder Executivo Municipal autorizado a apoiar a realização do evento de que trata esta Lei, inclusive com a destinação de recursos financeiros , através da Secretaria Municipal de Educação e Cultura .\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - Esta Lei entrará em vigor na data de sua publicação, revogadas todas as disposições em contrário.\nREGISTRE-SE E PUBLIQUE-SE GABINETE DO PREFEITO MUNICIPAL DE JEQUIÉ, em 28 de maio de 1999.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.478, de 28 de maio de 1999; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1999-01477",
+   "short": "Lei 1477/1999",
+   "title": "Lei nº 1.477, de 28 de maio de 1999",
+   "url": "https://sapl.jequie.ba.leg.br/norma/1048",
+   "first_law": "lei-1999-01477",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1999-05-28",
+     "source_url": "https://sapl.jequie.ba.leg.br/media/sapl/public/normajuridica/1999/1048/lei1477.pdf",
+     "sha256": "8d53ed16b17a1a0647b32135b72d2d52784b2d6f18c778931c666d65d674d54e",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 1.477/99 AUTORIZA REALIZAÇÃO DE CONCURSO PÚBLICO PARA O MAGISTÉRIO MUNICIPAL CRIANDO OS RESPECTIVOS CARGOS E VAGAS, E DÁ OUTRAS PROVIDÊNCIAS.\nO PREFEITO MUNICIPAL DE JEQUIÉ, ESTADO DA BAHIA, faço saber que a Câmara de Vereadores aprovou, e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Na forma do disposto no artigo 12º e seguinte da Lei n.º 1.445/98 - Estatuto do Magistério Municipal, ficam criados noventa (90) cargos e correspondentes vagas para o Nível II, destinadas a docentes com habilitação em magistério do ensino fundamental de primeiro grau, da primeira (1ª) a quarta (4ª) série, conforme descrição contida no artigo 16, § 1º, III, do diploma retro indicado.\nParágrafo Único - Os cargos e vagas criados nesta Lei, destinar-se-ão, exclusivamente, aos seguintes distritos e povoados do Município de Jequié: Florestal, trinta e sete (37); Itaibó, dezesseis (16); Boaçú, sete (07); Oriente Novo, sete (07);\nMorro Verde, três (03); Baixão, três (03); Monte Branco, três (03); Cajueiro, duas (02) e Itajurú, doze (12).\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Fica o Poder Executivo autorizado a deflagrar concurso público para preenchimento de cargos e vagas do magistério público municipal, inclusive daqueles criados por esta Lei.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º - Os cargos e vagas previstos nesta Lei, serão específicos para distritos e povoados do Município de Jequié, de modo que, o candidato que se inscrever para concorrer a um cargo e correspondente vaga, será classificado, unicamente, para a localidade que exercer a opção, vedado o aproveitamento para qualquer outro local.\n"
+      },
+      "art-0004": {
+       "label": "Art. 4º",
+       "kind": "article",
+       "text": "Art. 4º - O provimento dos cargos e vagas criados em decorrência desta Lei, será efetuado mediante decreto exarado pelo Poder Executivo, obedecendo regras e ritos prescritos na Lei n.º 1.445/98, inclusive quanto as atribuições, requisitos de preenchimento e perspectivas de desenvolvimento funcional.\n"
+      },
+      "art-0005": {
+       "label": "Art. 5º",
+       "kind": "article",
+       "text": "Art. 5º - Esta Lei entrará em vigor na data de sua publicação, revogadas todas as disposições em contrário.\nREGISTRE-SE E PUBLIQUE-SE GABINETE DO PREFEITO MUNICIPAL DE JEQUIÉ, em 28 de maio de 1999.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.477, de 28 de maio de 1999; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1999-01480",
+   "short": "Lei 1480/1999",
+   "title": "Lei nº 1.480, de 6 de maio de 1999",
+   "url": "https://sapl.jequie.ba.leg.br/norma/1051",
+   "first_law": "lei-1999-01480",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1999-05-06",
+     "source_url": "https://sapl.jequie.ba.leg.br/media/sapl/public/normajuridica/1999/1051/lei1480.pdf",
+     "sha256": "ac4a0bb24354826e535702fdf06274d0074c0b4b063bc9120c7cd3f53f7afd85",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 1.480/99 DENOMINA DE QUADRA POLIESPORTIVA KLEBER BARRETO A QUADRA POLIESPORTIVA DO HORTO FLORESTAL, E DÁ OUTRAS PROVIDÊNCIAS .\nO PREFEITO MUNICIPAL DE JEQUIÉ, ESTADO DA BAHIA, faço saber que a Câmara aprovou, e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominado de Quadra Poliesportiva Kleber Barreto, a quadra poliesportiva do Horto Florestal.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º-Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nREGISTRE-SE E PUBLIQUE-SE GABINETE DO PREFEITO MUNICIPAL DE JEQUIÉ, em 06 de maio de 1999.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.480, de 6 de maio de 1999; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1999-01476",
+   "short": "Lei 1476/1999",
+   "title": "Lei nº 1.476, de 6 de maio de 1999",
+   "url": "https://sapl.jequie.ba.leg.br/norma/1047",
+   "first_law": "lei-1999-01476",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1999-05-06",
+     "source_url": "https://sapl.jequie.ba.leg.br/media/sapl/public/normajuridica/1999/1047/lei1476.pdf",
+     "sha256": "eab01626829198e6db66ca12b7ee3f6f1c9a8b11bdef438eaaa2930ec3ad50c5",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 1.476/99 DENOMINA DE RAMIRO TOURINHO O LARGO SITUADO NO CONJUNTO HABITACIONAL SÃO JUDAS TADEU - MUTIRÃO E DÁ OUTRAS PROVIDÊNCIAS .\nO PREFEITO MUNICIPAL DE JEQUIÉ, ESTADO DA BAHIA, faço saber que a Câmara aprovou, e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica denominado de Ramiro Tourinho, o Largo situado no Conjunto Habitacional São Judas Tadeu - Mutirão, no bairro São José, neste Município de Jequié - Bahia.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - O órgão competente do Poder Executivo Municipal tomará as providências cabíveis, para que sejam feitas as comunicações necessárias aos Correios e Telégrafos, à Telebahia, à Coelba e a Embasa, bem como a todos os moradores desta localidade.\n"
+      },
+      "art-0003": {
+       "label": "Art. 3º",
+       "kind": "article",
+       "text": "Art. 3º-Esta Lei entrará em vigor na data de sua publicação, revogadas as disposições em contrário.\nREGISTRE-SE E PUBLIQUE-SE GABINETE DO PREFEITO MUNICIPAL DE JEQUIÉ, em 06 de maio de 1999.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.476, de 6 de maio de 1999; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  },
+  {
+   "slug": "lei-1999-01475",
+   "short": "Lei 1475/1999",
+   "title": "Lei nº 1.475, de 6 de maio de 1999",
+   "url": "https://sapl.jequie.ba.leg.br/norma/1046",
+   "first_law": "lei-1999-01475",
+   "earlier_laws": [],
+   "versions": [
+    {
+     "from": "1999-05-06",
+     "source_url": "https://sapl.jequie.ba.leg.br/media/sapl/public/normajuridica/1999/1046/lei1475.pdf",
+     "sha256": "d94c2e01da524e648ffc5405b0b71421a8f9e727bc92d4c5054554bd2e9cdb35",
+     "units": {
+      "000-titulo": {
+       "label": "Título",
+       "kind": "title",
+       "text": "# LEI N.º 1.475/1999 CONSIDERA DE UTILIDADE PÚBLICA MUNICIPAL A ASSOCIAÇÃO BRASILEIRA DE ODONTOLOGIA - SUB SECÇÃO DE JEQUIÉ - BAHIA.\nO PREFEITO MUNICIPAL DE JEQUIÉ, ESTADO DA BAHIA, faço saber que a Câmara aprovou, e eu sanciono a seguinte Lei:\n"
+      },
+      "art-0001": {
+       "label": "Art. 1º",
+       "kind": "article",
+       "text": "Art. 1º - Fica considerada de Utilidade Pública Municipal a Associação Brasileira de Odontologia - Sub-Secção de Jequié - Bahia.\n"
+      },
+      "art-0002": {
+       "label": "Art. 2º",
+       "kind": "article",
+       "text": "Art. 2º - Revogadas as disposições, esta Lei entra em vigor na data de sua publicação.\nRegistre-se e Publique-se GABINETE DO PREFEITO MUNICIPAL DE JEQUIÉ, EM 06 DE MAIO DE 1999.\n"
+      }
+     },
+     "note": "As enacted, from the PDF the Câmara's SAPL holds for Lei nº 1.475, de 6 de maio de 1999; dated by its date (SAPL records no publication date)."
+    }
+   ]
+  }
+ ],
+ "applies": [],
+ "decisions": [
+  "Each municipal law (\"Lei\" and \"Lei Complementar\") is given as enacted, from the PDF the Câmara's SAPL holds for it, credited to the law itself and dated by the publication date SAPL records for it (else by the law's own date). Later amendments by other laws are not worked into earlier laws: each law is its own file set as enacted. Laws are taken newest first, in parts.",
+  "Left out: scans (with or without an OCR layer), PDFs whose heading does not carry the record's number, texts with no article or no closing date line, texts carrying alteration notes, and laws whose vigência clause sets another day than their publication (or that have none, so that the 45 days of the LINDB apply).",
+  "The text runs from the law's heading to its closing date line (signatures after it are left out); lines repeated at the top or bottom of two or more pages (letterheads, footers) and page numbers are left out. Lines are joined into paragraphs: a new paragraph starts at a provision label, a heading line, or after a line ending in \".\", \";\" or \":\". One file per Art.; \"000-titulo\" holds what comes before the first article."
+ ],
+ "ai_use": [
+  "Claude Code (claude-opus-5-5) wrote Lexifina's code and chose the sources. No model output is used as legal text or dates: every word comes from the Câmara's SAPL."
+ ]
+}
